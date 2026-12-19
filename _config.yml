@@ -1,6 +1,7 @@
 title: Passage Secret
 description: Curated rare French vintage clothing, accessories and objects handpicked across France.
 url: "https://passagesecretarchive.com"
+baseurl: "/Passagesecret"
 email: bonjour@passagesecretarchive.com
 
 plugins:
