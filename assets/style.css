@@ -601,4 +601,44 @@ footer { padding: 0.6rem 6vw 1.2rem; text-align: center; }
 
 .piece-essay p { font-family: var(--font-sans); font-size: 0.82rem; font-weight: 300; line-height: 2.1; letter-spacing: 0.03em; color: var(--ink-soft); margin-bottom: 1.4rem; }
 
+/* Swipe-to-Delete Bag Item */
+.bag-item-wrap {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.bag-item-delete-bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 1.3rem;
+  width: 88px;
+  background-color: var(--ink-espresso);
+  color: var(--bg-parchment);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.bag-item {
+  position: relative;
+  z-index: 2;
+  background-color: var(--bg-drawer);
+  display: flex;
+  gap: 1rem;
+  padding-bottom: 1.3rem;
+  border-bottom: none;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  touch-action: pan-y;
+}
+
+.bag-item.swiping {
+  transition: none;
+}
 .close-wrap { text-align: center; }
