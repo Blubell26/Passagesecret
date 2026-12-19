@@ -382,10 +382,10 @@
     <div>
       <button class="drawer-close" id="closeBtn">&times; Close</button>
       <ul class="drawer-menu">
-      <li><a href="/clothing/">Clothing</a></li>
-      <li><a href="/accessories/">Accessories</a></li>
-      <li><a href="/objects/">Objects</a></li>
-      </ul>
+  <li><a href="{{ '/clothing/' | relative_url }}">Clothing</a></li>
+  <li><a href="{{ '/accessories/' | relative_url }}">Accessories</a></li>
+  <li><a href="{{ '/objects/' | relative_url }}">Objects</a></li>
+  </ul>
       <ul class="drawer-sub">
         <li><button onclick="openInfo('shipping')">Shipping &amp; Returns</button></li>
         <li><button onclick="openInfo('newsletter')">Newsletter</button></li>
