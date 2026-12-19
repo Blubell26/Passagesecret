@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page.title }}{% if page.era %}, {{ page.era }}{% endif %} — Passage Secret</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}" />
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+  <link rel="icon" type="image/svg+xml" href="/emblem.svg" />
+
+  <meta property="og:type" content="{% if page.images %}product{% else %}website{% endif %}" />
+  <meta property="og:site_name" content="Passage Secret" />
+  <meta property="og:title" content="{{ page.title | escape }}" />
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}" />
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+  {% if page.images %}<meta property="og:image" content="{{ site.url }}/{{ page.images[0] }}" />{% endif %}
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body data-email="{{ site.email }}">
+
+  <div class="drawer-overlay" id="overlay"></div>
+  <aside class="nav-drawer" id="drawer" aria-hidden="true">
+    <div>
+      <button class="drawer-close" id="closeBtn">&times; Close</button>
+      <ul class="drawer-menu">
+        <li><a href="/clothing.html"{% if page.section == 'clothing' %} class="active"{% endif %}>Clothing</a></li>
+        <li><a href="/accessories.html"{% if page.section == 'accessories' %} class="active"{% endif %}>Accessories</a></li>
+        <li><a href="/objects.html"{% if page.section == 'objects' %} class="active"{% endif %}>Objects</a></li>
+      </ul>
+      <ul class="drawer-sub">
+        <li><button onclick="openInfo('shipping')">Shipping &amp; Returns</button></li>
+        <li><button onclick="openInfo('newsletter')">Newsletter</button></li>
+        <li><a href="mailto:{{ site.email }}">Contact</a></li>
+      </ul>
+    </div>
+    <div style="opacity: 0.75; padding-bottom: 0.5rem;">
+      <svg width="20" height="30" viewBox="0 0 64 96" fill="none" stroke="#1E1B18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M32 10 C 21.5 10, 14 18, 14 28 C 14 34.5, 17.5 40.2, 22.8 43.2 L 17.5 82 C 17.2 84.2, 18.9 86, 21.1 86 L 42.9 86 C 45.1 86, 46.8 84.2, 46.5 82 L 41.2 43.2 C 46.5 40.2, 50 34.5, 50 28 C 50 18, 42.5 10, 32 10 Z" />
+        <path d="M32 76 C 31.5 62, 32.8 48, 32 34" />
+        <path d="M32 62 C 26 60, 23.5 55.5, 25 53 C 27.5 54.5, 30.5 58, 32 62 Z" />
+        <path d="M32 51 C 38 49, 40.5 44.5, 39 42 C 36.5 43.5, 33.5 47, 32 51 Z" />
+        <path d="M32 34 C 27.5 33.5, 26.5 28.5, 29 24.5 C 30.5 26.5, 31.5 28, 32 29.5 C 32.5 28, 33.5 26.5, 35 24.5 C 37.5 28.5, 36.5 33.5, 32 34 Z" />
+        <path d="M29.8 26.2 C 31.2 24.5, 32.8 24.5, 34.2 26.2" />
+      </svg>
+    </div>
+  </aside>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-btn" id="openBtn" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="/" class="brand-title">
+        Passage Secret <span class="brand-subtitle">The Archive</span>
+      </a>
+    </div>
+
+    <a href="mailto:{{ site.email }}" class="bag-link" aria-label="Inquire">
+      <svg viewBox="0 0 28 32">
+        <path d="M9 10V7a5 5 0 0 1 10 0v3" />
+        <path d="M4 10h20l2 19H2L4 10z" />
+      </svg>
+      <span class="bag-count">0</span>
+    </a>
+  </header>
+
+  <main class="hero-stage" id="heroStage">
+    <div id="pageContent">
+{{ content }}
+    </div>
+    <div class="info-stage" id="infoStage"></div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <button onclick="openInfo('shipping')">Shipping</button>
+      <span class="sep">/</span>
+      <button onclick="openInfo('returns')">Returns</button>
+      <span class="sep">/</span>
+      <button onclick="openInfo('conditions')">Conditions</button>
+      <span class="sep">/</span>
+      <button onclick="openInfo('newsletter')">Newsletter</button>
+      <span class="sep">/</span>
+      <a href="mailto:{{ site.email }}">Contact</a>
+    </div>
+    <div class="footer-emblem">
+      <svg width="20" height="30" viewBox="0 0 64 96" fill="none" stroke="#1E1B18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M32 10 C 21.5 10, 14 18, 14 28 C 14 34.5, 17.5 40.2, 22.8 43.2 L 17.5 82 C 17.2 84.2, 18.9 86, 21.1 86 L 42.9 86 C 45.1 86, 46.8 84.2, 46.5 82 L 41.2 43.2 C 46.5 40.2, 50 34.5, 50 28 C 50 18, 42.5 10, 32 10 Z" />
+        <path d="M32 76 C 31.5 62, 32.8 48, 32 34" />
+        <path d="M32 62 C 26 60, 23.5 55.5, 25 53 C 27.5 54.5, 30.5 58, 32 62 Z" />
+        <path d="M32 51 C 38 49, 40.5 44.5, 39 42 C 36.5 43.5, 33.5 47, 32 51 Z" />
+        <path d="M32 34 C 27.5 33.5, 26.5 28.5, 29 24.5 C 30.5 26.5, 31.5 28, 32 29.5 C 32.5 28, 33.5 26.5, 35 24.5 C 37.5 28.5, 36.5 33.5, 32 34 Z" />
+        <path d="M29.8 26.2 C 31.2 24.5, 32.8 24.5, 34.2 26.2" />
+      </svg>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+</body>
+</html>
