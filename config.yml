@@ -1,0 +1,25 @@
+title: Passage Secret
+description: Curated rare French vintage clothing, accessories and objects handpicked across France.
+url: "https://passagesecretarchive.com"
+email: bonjour@passagesecretarchive.com
+
+plugins:
+  - jekyll-sitemap
+
+collections:
+  pieces:
+    output: true
+    permalink: /pieces/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "pieces"
+    values:
+      layout: piece
+
+exclude:
+  - archive.json
+  - README.md
+  - Gemfile
+  - Gemfile.lock
