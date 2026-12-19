@@ -590,17 +590,22 @@
 
     function openInfoModal(type) {
       toggleMenu(false);
-      if (type === 'shipping') {
+            if (type === 'shipping') {
         modalBody.innerHTML = `
-          <h3>Shipping, Returns &amp; Conditions</h3>
-          <p><strong>Shipping:</strong> All pieces are dispatched from France via tracked and insured Colissimo or international courier within 2–4 business days.</p>
-          <p><strong>Condition:</strong> Each object is an authentic vintage or antique find and carries the gentle patina of its era. Detailed measurements and natural-light photographs are provided prior to dispatch.</p>
-          <p><strong>Returns:</strong> Because every item is singular, please write to bonjour@passagesecret.fr with any sizing or condition questions before acquiring.</p>
+          <h3>Shipping</h3>
+          <p>All domestic and European orders are shipped through La Poste Colissimo with tracking. All international orders ship through DHL Express. We are not responsible for items being lost in shipment, nor when items are delivered via tracking but item is not found by recipient.</p>
+          <p>Please note with international orders your purchase may be subject to customs fees, duties, or taxes that you will need to pay upon receiving your order. We are not responsible for any fees concerning customs, duties, or taxes with any purchase.</p>
+          <p>Once the item has left our hands, it is in the hands of La Poste/DHL and all following action will need to be taken with La Poste/DHL. If for any reason a package is returned to us (incorrect address/unclaimed/etc) the shipping fee will have to be paid again in order to get the package sent out again.</p>
+          <h3 style="margin-top: 1.5rem;">Returns</h3>
+          <p>All items are FINAL SALE. Every item is rare and thoughtfully selected. Measurements, quality, material, and photos are all listed in descriptions of every item to ensure the item is being represented fully. Vintage items may have slight imperfections due to age and previous wear, please appreciate these items for their character.</p>
+        `;
+      }
+
         `;
       } else if (type === 'newsletter') {
         modalBody.innerHTML = `
           <h3>Newsletter</h3>
-          <p>Receive a quiet dispatch whenever rare pieces are uncovered in France, before they enter the public catalog.</p>
+          <p>Receive a dispatch whenever rare pieces are uncovered in France, before they enter the public catalog.</p>
           <form action="mailto:bonjour@passagesecret.fr" method="post" enctype="text/plain">
             <input type="email" name="email" class="newsletter-input" placeholder="Your email address" required />
             <button type="submit" class="btn-submit">Subscribe</button>
