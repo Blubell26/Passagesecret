@@ -1,0 +1,44 @@
+---
+layout: default
+---
+<article class="piece-page">
+  <div class="piece-grid">
+    <div class="piece-photos">
+      {% for img in page.images %}
+      <img src="/{{ img }}" alt="{{ page.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      {% endfor %}
+    </div>
+    <div class="piece-details">
+      <h1>{{ page.title }}</h1>
+      <p class="piece-meta-line">{{ page.era }} · Sourced in {{ page.origin }} · {% if page.status == 'sold' %}Archived{% else %}{{ page.price }}{% endif %}</p>
+      <p class="piece-copy">{{ page.description }}</p>
+      <div class="piece-specs">{% for s in page.specs %}{{ s }}<br>{% endfor %}</div>
+      <div class="piece-actions">
+        {% if page.status == 'sold' %}
+        <span class="ghost-btn">Archived Piece</span>
+        {% else %}
+        <a class="newsletter-pill-btn" href="mailto:{{ site.email }}?subject={{ 'Acquisition Inquiry: ' | append: page.title | url_encode | replace: '+', '%20' }}">Inquire to Acquire</a>
+        {% endif %}
+        <a class="ghost-btn" href="/{{ page.section }}.html">Back to {{ page.section }}</a>
+      </div>
+    </div>
+  </div>
+</article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "image": [{% for img in page.images %}{{ site.url | append: '/' | append: img | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "itemCondition": "https://schema.org/UsedCondition",
+  "offers": {
+    "@type": "Offer",
+    "url": {{ site.url | append: page.url | jsonify }},
+    "priceCurrency": "EUR",
+    "price": "{{ page.price_eur }}",
+    "availability": "{% if page.status == 'sold' %}https://schema.org/SoldOut{% else %}https://schema.org/InStock{% endif %}"
+  }
+}
+</script>
