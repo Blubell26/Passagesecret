@@ -355,77 +355,75 @@
       line-height: 1.5;
     }
 
-    /* Info Modal for Shipping / Newsletter */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(30, 27, 24, 0.35);
+        /* Inline Center Stage for Shipping, Returns & Newsletter */
+    .info-stage {
       display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 1.5rem;
-      z-index: 60;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal-card {
-      background: var(--bg-parchment);
-      border: 1px solid var(--hairline);
-      max-width: 480px;
       width: 100%;
-      padding: 2.2rem;
-      position: relative;
+      max-width: 440px;
+      text-align: center;
+      padding: 1.5rem 0 2.5rem;
     }
 
-    .modal-close {
-      position: absolute;
-      top: 1.2rem;
-      right: 1.4rem;
-      background: none;
-      border: none;
+    .info-stage.active {
+      display: block;
+      animation: fadeSlide 0.45s ease;
+    }
+
+    .info-stage h3 {
       font-family: var(--font-sans);
-      font-size: 0.7rem;
-      letter-spacing: 0.18em;
+      font-size: 0.72rem;
+      font-weight: 400;
+      letter-spacing: 0.24em;
       text-transform: uppercase;
       color: var(--ink-muted);
-      cursor: pointer;
+      margin-bottom: 1.4rem;
     }
 
-    .modal-card h3 {
-      font-size: 1.6rem;
-      font-weight: 400;
-      margin-bottom: 0.75rem;
-    }
-
-    .modal-card p {
-      color: var(--ink-muted);
-      font-size: 1.05rem;
-      line-height: 1.6;
-      margin-bottom: 1rem;
-    }
-
-    .newsletter-input {
-      width: 100%;
-      padding: 0.75rem 0.9rem;
-      border: 1px solid var(--ink-espresso);
-      background: transparent;
-      font-family: var(--font-serif);
-      font-size: 1.05rem;
-      margin-bottom: 0.8rem;
-    }
-
-    .btn-submit {
-      width: 100%;
-      padding: 0.8rem;
-      background: var(--ink-espresso);
-      color: var(--bg-parchment);
-      border: 1px solid var(--ink-espresso);
+    .info-stage p {
       font-family: var(--font-sans);
-      font-size: 0.7rem;
-      letter-spacing: 0.2em;
+      font-size: 0.84rem;
+      font-weight: 300;
+      line-height: 1.9;
+      color: var(--ink-muted);
+      margin-bottom: 2.2rem;
+    }
+
+    .info-stage p em {
+      font-style: italic;
+    }
+
+    .newsletter-intro {
+      font-family: var(--font-serif) !important;
+      font-style: italic;
+      font-size: 1.15rem !important;
+      line-height: 1.75 !important;
+      color: var(--ink-espresso) !important;
+      margin-bottom: 1.8rem !important;
+    }
+
+    .info-stage input {
+      width: 100%;
+      max-width: 340px;
+      padding: 0.9rem 1rem;
+      border: 1px solid rgba(30, 27, 24, 0.22);
+      background: transparent;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      color: var(--ink-espresso);
+      margin-bottom: 1.3rem;
+      outline: none;
+    }
+
+    .newsletter-pill-btn {
+      display: inline-block;
+      padding: 0.85rem 2.2rem;
+      background-color: var(--ink-espresso);
+      color: var(--bg-parchment);
+      border: none;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
       cursor: pointer;
     }
@@ -517,6 +515,7 @@
 
 
     </div>
+      <div class="info-stage" id="infoStage"></div>
   </main>
 
   <!-- Quiet Tracked-Out Footer Links -->
@@ -543,14 +542,6 @@
       </svg>
     </div>
   </footer>
-
-  <!-- Modal for Footer Info -->
-  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal()">
-    <div class="modal-card" onclick="event.stopPropagation()">
-      <button class="modal-close" onclick="closeModal()">&times; Close</button>
-      <div id="modalBody"></div>
-    </div>
-  </div>
 
   <script>
     const openBtn = document.getElementById('openBtn');
