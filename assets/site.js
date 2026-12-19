@@ -60,3 +60,110 @@ function closeInfo() {
   stage.innerHTML = '';
   pageContent.style.display = '';
 }
+
+// Selection Bag (Multi-piece localStorage state)
+const openBagBtn = document.getElementById('openBagBtn');
+const closeBagBtn = document.getElementById('closeBagBtn');
+const bagDrawer = document.getElementById('bagDrawer');
+const bagItemsEl = document.getElementById('bagItems');
+const bagFooterEl = document.getElementById('bagFooter');
+const bagCountEl = document.getElementById('bagCount');
+const bagTotalEl = document.getElementById('bagTotal');
+const bagCheckoutBtn = document.getElementById('bagCheckoutBtn');
+const addToBagBtn = document.getElementById('addToBagBtn');
+const storeEmail = document.body.dataset.email || 'bonjour@passagesecretarchive.com';
+
+let selection = JSON.parse(localStorage.getItem('psa_selection') || '[]');
+
+function toggleBag(isOpen) {
+  if (!bagDrawer) return;
+  if (isOpen && typeof toggleMenu === 'function') toggleMenu(false);
+  bagDrawer.classList.toggle('open', isOpen);
+  if (typeof overlay !== 'undefined' && overlay) overlay.classList.toggle('open', isOpen);
+  bagDrawer.setAttribute('aria-hidden', !isOpen);
+}
+
+function saveSelection() {
+  localStorage.setItem('psa_selection', JSON.stringify(selection));
+  renderBag();
+}
+
+function removeFromBag(id) {
+  selection = selection.filter(item => item.id !== id);
+  saveSelection();
+  if (addToBagBtn && addToBagBtn.dataset.id === id) {
+    addToBagBtn.textContent = 'Add to Bag';
+  }
+}
+
+function renderBag() {
+  if (bagCountEl) bagCountEl.textContent = selection.length;
+  if (!bagItemsEl) return;
+
+  if (selection.length === 0) {
+    bagItemsEl.innerHTML = '<p class="bag-empty">Your archive selection is empty.</p>';
+    if (bagFooterEl) bagFooterEl.style.display = 'none';
+    return;
+  }
+
+  let total = 0;
+  bagItemsEl.innerHTML = selection.map(item => {
+    total += Number(item.price || 0);
+    return `
+      <div class="bag-item">
+        <img src="${item.image}" alt="${item.title}">
+        <div class="bag-item-info">
+          <div>
+            <div class="bag-item-title">${item.title}</div>
+            <div class="bag-item-meta">${item.era} · ${item.displayPrice}</div>
+          </div>
+          <button class="bag-remove" onclick="removeFromBag('${item.id}')">Remove</button>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  if (bagTotalEl) bagTotalEl.textContent = `€${total.toLocaleString('en-US')}`;
+  if (bagFooterEl) bagFooterEl.style.display = 'block';
+
+  const subject = encodeURIComponent(
+    selection.length === 1
+      ? `Acquisition Inquiry: ${selection[0].title}`
+      : `Combined Acquisition Inquiry (${selection.length} pieces)`
+  );
+  const lines = selection.map((item, i) => `${i + 1}. ${item.title} (${item.era}) — ${item.displayPrice}`).join('\n');
+  const body = encodeURIComponent(
+    `Bonjour,\n\nI would like to acquire the following archive piece(s):\n\n${lines}\n\nSubtotal: €${total.toLocaleString('en-US')}\nShipping destination (City / Country):\n\nMerci.`
+  );
+  if (bagCheckoutBtn) bagCheckoutBtn.href = `mailto:${storeEmail}?subject=${subject}&body=${body}`;
+}
+
+if (openBagBtn) openBagBtn.addEventListener('click', () => toggleBag(true));
+if (closeBagBtn) closeBagBtn.addEventListener('click', () => toggleBag(false));
+if (typeof overlay !== 'undefined' && overlay) {
+  overlay.addEventListener('click', () => toggleBag(false));
+}
+
+if (addToBagBtn) {
+  if (selection.some(item => item.id === addToBagBtn.dataset.id)) {
+    addToBagBtn.textContent = 'In Your Selection';
+  }
+  addToBagBtn.addEventListener('click', () => {
+    const item = {
+      id: addToBagBtn.dataset.id,
+      title: addToBagBtn.dataset.title,
+      era: addToBagBtn.dataset.era,
+      price: Number(addToBagBtn.dataset.price || 0),
+      displayPrice: addToBagBtn.dataset.displayPrice,
+      image: addToBagBtn.dataset.image
+    };
+    if (!selection.some(existing => existing.id === item.id)) {
+      selection.push(item);
+      saveSelection();
+    }
+    addToBagBtn.textContent = 'In Your Selection';
+    toggleBag(true);
+  });
+}
+
+renderBag();
