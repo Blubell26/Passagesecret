@@ -3,8 +3,8 @@ title: "1950s Essel NYLOR-SOL Cat-Eye Gold Sunglasses & Original Case"
 section: accessories
 era: "Circa 1950s"
 origin: "France"
-price: "€250"
-price_eur: 250
+price: "€435"
+price_eur: 435
 status: available
 date: 2026-12-19
 images:
