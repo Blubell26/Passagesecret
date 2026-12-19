@@ -50,6 +50,24 @@
     </div>
   </aside>
 
+  <aside class="bag-drawer" id="bagDrawer" aria-hidden="true">
+    <div style="display:flex;flex-direction:column;height:100%;">
+      <div class="bag-header">
+        <span class="bag-title">Selection</span>
+        <button class="drawer-close" id="closeBagBtn" style="margin:0;">&times; Close</button>
+      </div>
+      <div class="bag-items" id="bagItems"></div>
+      <div class="bag-footer" id="bagFooter" style="display:none;">
+        <div class="bag-total-row">
+          <span>Subtotal</span>
+          <span id="bagTotal">€0</span>
+        </div>
+        <p class="bag-note">All pieces are final sale · Combined Colissimo or DHL Express shipping confirmed by email.</p>
+        <a class="newsletter-pill-btn" id="bagCheckoutBtn" href="#" style="width:100%;text-align:center;">Request Combined Acquisition</a>
+      </div>
+    </div>
+  </aside>
+
   <header class="topbar">
     <div class="topbar-left">
       <button class="menu-btn" id="openBtn" aria-label="Open menu">
@@ -62,38 +80,13 @@
       </a>
     </div>
 
-   <button class="bag-link bag-btn" id="openBagBtn" aria-label="Open selection bag">
-  <svg viewBox="0 0 28 32">
-    <path d="M9 10V7a5 5 0 0 1 10 0v3" />
-    <path d="M4 10h20l2 19H2L4 10z" />
-  </svg>
-  <span class="bag-count" id="bagCount">0</span>
-</button>
-
-    <aside class="bag-drawer" id="bagDrawer" aria-hidden="true">
-  <div style="display:flex;flex-direction:column;height:100%;">
-    <div class="bag-header">
-      <span class="bag-title">Selection</span>
-      <button class="drawer-close" id="closeBagBtn" style="margin:0;">&times; Close</button>
-    </div>
-    <div class="bag-items" id="bagItems"></div>
-    <div class="bag-footer" id="bagFooter" style="display:none;">
-      <div class="bag-total-row">
-        <span>Subtotal</span>
-        <span id="bagTotal">€0</span>
-      </div>
-      <p class="bag-note">All pieces are final sale · Combined Colissimo or DHL Express shipping confirmed by email.</p>
-      <a class="newsletter-pill-btn" id="bagCheckoutBtn" href="#" style="width:100%;text-align:center;">Request Combined Acquisition</a>
-    </div>
-  </div>
-</aside>
-
-      <svg viewBox="0 0 28 32">
+    <button class="bag-link bag-btn" id="openBagBtn" aria-label="Open selection bag">
+      <svg width="28" height="32" viewBox="0 0 28 32" fill="none" stroke="currentColor" stroke-width="1.4">
         <path d="M9 10V7a5 5 0 0 1 10 0v3" />
         <path d="M4 10h20l2 19H2L4 10z" />
       </svg>
-      <span class="bag-count">0</span>
-    </a>
+      <span class="bag-count" id="bagCount">0</span>
+    </button>
   </header>
 
   <main class="hero-stage" id="heroStage">
