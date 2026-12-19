@@ -8,19 +8,21 @@ layout: default
       <img src="{{ img | relative_url }}" alt="{{ page.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
       {% endfor %}
     </div>
-    <div class="piece-details">
-      <h1>{{ page.title }}</h1>
-      <p class="piece-meta-line">{{ page.era }} · Sourced in {{ page.origin }} · {% if page.status == 'sold' %}Archived{% else %}{{ page.price }}{% endif %}</p>
-      <p class="piece-copy">{{ page.description }}</p>
-      <div class="piece-specs">{% for s in page.specs %}{{ s }}<br>{% endfor %}</div>
-      <div class="piece-actions">
-        {% if page.status == 'sold' %}
-        <span class="ghost-btn">Archived Piece</span>
-        {% else %}
-        <a class="newsletter-pill-btn" href="mailto:{{ site.email }}?subject={{ 'Acquisition Inquiry: ' | append: page.title | url_encode | replace: '+', '%20' }}">Inquire to Acquire</a>
-        {% endif %}
-        <a class="ghost-btn" href="{{ '/' | append: page.section | append: '/' | relative_url }}">Back to {{ page.section }}</a>
-      </div>
+    <div class="piece-actions">
+  {% if page.status == 'sold' %}
+  <span class="ghost-btn">Archived Piece</span>
+  {% else %}
+  <button class="newsletter-pill-btn" id="addToBagBtn"
+    data-id="{{ page.url }}"
+    data-title="{{ page.title | escape }}"
+    data-era="{{ page.era | escape }}"
+    data-price="{{ page.price_eur | default: 0 }}"
+    data-display-price="{{ page.price | escape }}"
+    data-image="{{ page.images[0] | relative_url }}">Add to Bag</button>
+  <a class="ghost-btn" href="{{ '/' | append: page.section | append: '/' | relative_url }}">Back to {{ page.section }}</a>
+  {% endif %}
+</div>
+
     </div>
   </div>
 </article>
