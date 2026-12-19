@@ -10,7 +10,7 @@
   <!-- Editorial Google Fonts -->
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
+ <link href="https://googleapis.com" rel="stylesheet">
 
   <!-- Structured Data for Google Search Discovery -->
   <script type="application/ld+json">
@@ -90,15 +90,29 @@
       height: 1.4px;
       background-color: var(--ink-espresso);
     }
+    
+.brand-title {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.7rem;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.65rem;
+}
 
-    .brand-title {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 1.75rem;
-      font-weight: 400;
-      letter-spacing: 0.01em;
-      cursor: pointer;
-    }
+.brand-subtitle {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.56rem;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
 
     .bag-link {
       position: relative;
@@ -428,7 +442,10 @@
         <span></span>
         <span></span>
       </button>
-      <span class="brand-title" onclick="goToSlide(0)">Passage Secret</span>
+            <span class="brand-title" onclick="goToSlide(0)">
+        Passage Secret <span class="brand-subtitle">The Archive</span>
+      </span>
+
     </div>
 
     <a href="mailto:bonjour@passagesecret.fr?subject=Acquisition%20Inquiry" class="bag-link" aria-label="Inquire">
