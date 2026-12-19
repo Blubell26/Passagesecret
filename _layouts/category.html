@@ -11,9 +11,9 @@ layout: default
   {% if list.size > 0 %}
   <div class="archive-grid">
     {% for p in list %}
-    <a class="archive-item" href="{{ p.url }}">
+    <a class="archive-item" href="{{ p.url | relative_url }}">
       <div class="archive-thumb">
-        <img src="/{{ p.images[0] }}" alt="{{ p.alt | escape }}" loading="lazy">
+        <img src="{{ p.images[0] | relative_url }}" alt="{{ p.alt | escape }}" loading="lazy">
       </div>
       <div class="archive-caption">
         <div>
