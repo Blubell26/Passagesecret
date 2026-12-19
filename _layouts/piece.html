@@ -5,7 +5,7 @@ layout: default
   <div class="piece-grid">
     <div class="piece-photos">
       {% for img in page.images %}
-      <img src="/{{ img }}" alt="{{ page.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      <img src="{{ img | relative_url }}" alt="{{ page.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
       {% endfor %}
     </div>
     <div class="piece-details">
@@ -19,7 +19,7 @@ layout: default
         {% else %}
         <a class="newsletter-pill-btn" href="mailto:{{ site.email }}?subject={{ 'Acquisition Inquiry: ' | append: page.title | url_encode | replace: '+', '%20' }}">Inquire to Acquire</a>
         {% endif %}
-        <a class="ghost-btn" href="/{{ page.section }}/">Back to {{ page.section }}</a>
+        <a class="ghost-btn" href="{{ '/' | append: page.section | append: '/' | relative_url }}">Back to {{ page.section }}</a>
       </div>
     </div>
   </div>
