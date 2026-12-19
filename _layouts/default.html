@@ -6,7 +6,7 @@
   <title>{{ page.title }}{% if page.era %}, {{ page.era }}{% endif %} — Passage Secret</title>
   <meta name="description" content="{{ page.description | default: site.description | escape }}" />
   <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
-  <link rel="icon" type="image/svg+xml" href="/emblem.svg" />
+  <link rel="icon" type="image/svg+xml" href="{{ '/emblem.svg' | relative_url }}" />
 
   <meta property="og:type" content="{% if page.images %}product{% else %}website{% endif %}" />
   <meta property="og:site_name" content="Passage Secret" />
@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/style.css" />
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}" />
 </head>
 <body data-email="{{ site.email }}">
 
@@ -28,9 +28,9 @@
     <div>
       <button class="drawer-close" id="closeBtn">&times; Close</button>
       <ul class="drawer-menu">
-        <li><a href="/clothing/"{% if page.section == 'clothing' %} class="active"{% endif %}>Clothing</a></li>
-        <li><a href="/accessories/"{% if page.section == 'accessories' %} class="active"{% endif %}>Accessories</a></li>
-        <li><a href="/objects/"{% if page.section == 'objects' %} class="active"{% endif %}>Objects</a></li>
+        <li><a href="{{ '/clothing/' | relative_url }}"{% if page.section == 'clothing' %} class="active"{% endif %}>Clothing</a></li>
+        <li><a href="{{ '/accessories/' | relative_url }}"{% if page.section == 'accessories' %} class="active"{% endif %}>Accessories</a></li>
+        <li><a href="{{ '/objects/' | relative_url }}"{% if page.section == 'objects' %} class="active"{% endif %}>Objects</a></li>
       </ul>
       <ul class="drawer-sub">
         <li><button onclick="openInfo('shipping')">Shipping &amp; Returns</button></li>
@@ -57,7 +57,7 @@
         <span></span>
         <span></span>
       </button>
-      <a href="/" class="brand-title">
+      <a href="{{ '/' | relative_url }}" class="brand-title">
         Passage Secret <span class="brand-subtitle">The Archive</span>
       </a>
     </div>
@@ -102,6 +102,6 @@
     </div>
   </footer>
 
-  <script src="/assets/site.js"></script>
+  <script src="{{ '/assets/site.js' | relative_url }}"></script>
 </body>
 </html>
