@@ -12,6 +12,9 @@ layout: default
       <h1>{{ page.title }}</h1>
       <p class="piece-meta-line">{{ page.era }} · Sourced in {{ page.origin }} · {% if page.status == 'sold' %}Archived{% else %}{{ page.price }}{% endif %}</p>
       <p class="piece-copy">{{ page.description }}</p>
+      {% if content != blank %}
+      <div class="piece-essay">{{ content }}</div>
+      {% endif %}
       <div class="piece-specs">{% for s in page.specs %}{{ s }}<br>{% endfor %}</div>
       <div class="piece-actions">
         {% if page.status == 'sold' %}
@@ -36,15 +39,15 @@ layout: default
   "@context": "https://schema.org",
   "@type": "Product",
   "name": {{ page.title | jsonify }},
-  "description": {{ page.description | jsonify }},
+  "description": {{ page.description | default: content | strip_html | strip_newlines | jsonify }},
   "image": [{% for img in page.images %}{{ site.url | append: '/' | append: img | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
-  "itemCondition": "https://schema.org/UsedCondition",
+  "itemCondition": "https://schema.org",
   "offers": {
     "@type": "Offer",
     "url": {{ site.url | append: page.url | jsonify }},
     "priceCurrency": "EUR",
     "price": "{{ page.price_eur }}",
-    "availability": "{% if page.status == 'sold' %}https://schema.org/SoldOut{% else %}https://schema.org/InStock{% endif %}"
+    "availability": "{% if page.status == 'sold' %}https://schema.org{% else %}https://schema.org{% endif %}"
   }
 }
 </script>
