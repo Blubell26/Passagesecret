@@ -28,9 +28,9 @@
     <div>
       <button class="drawer-close" id="closeBtn">&times; Close</button>
       <ul class="drawer-menu">
-        <li><a href="/clothing.html"{% if page.section == 'clothing' %} class="active"{% endif %}>Clothing</a></li>
-        <li><a href="/accessories.html"{% if page.section == 'accessories' %} class="active"{% endif %}>Accessories</a></li>
-        <li><a href="/objects.html"{% if page.section == 'objects' %} class="active"{% endif %}>Objects</a></li>
+        <li><a href="/clothing/"{% if page.section == 'clothing' %} class="active"{% endif %}>Clothing</a></li>
+        <li><a href="/accessories/"{% if page.section == 'accessories' %} class="active"{% endif %}>Accessories</a></li>
+        <li><a href="/objects/"{% if page.section == 'objects' %} class="active"{% endif %}>Objects</a></li>
       </ul>
       <ul class="drawer-sub">
         <li><button onclick="openInfo('shipping')">Shipping &amp; Returns</button></li>
