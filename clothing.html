@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clothing — Passage Secret | The Archive</title>
+  <meta name="description" content="Curated French vintage clothing sourced across France, featuring 1960s André Courrèges Couture Future coats, architectural tailoring, and rare archival garments.">
+  <link rel="canonical" href="https://passagesecretarchive.com">
+
+  <!-- Typography: Cormorant Garamond 300 Italic & Inter -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Organic Search Structured Data: CollectionPage & Product List -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Clothing — Passage Secret The Archive",
+    "description": "Handpicked French vintage clothing from the 1960s and 1970s sourced across France.",
+    "url": "https://passagesecretarchive.com",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Passage Secret — The Archive",
+      "url": "https://passagesecretarchive.com"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Product",
+            "name": "1960s André Courrèges Couture Future Wool Gabardine Coat",
+            "description": "Architectural ivory wool gabardine coat from André Courrèges Couture Future Paris, circa 1967, sourced in Lyon.",
+            "brand": { "@type": "Brand", "name": "André Courrèges" },
+            "category": "Vintage Outerwear",
+            "itemCondition": "https://schema.org",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "EUR",
+              "price": "1450.00",
+              "availability": "https://schema.org",
+              "itemCondition": "https://schema.org",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingOrigin": { "@type": "DefinedRegion", "addressCountry": "FR" }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <button class="icon-btn" id="open-menu" aria-label="Open archive navigation">
+      <svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1">
+        <line x1="0" y1="1" x2="20" y2="1"/>
+        <line x1="0" y1="7" x2="20" y2="7"/>
+        <line x1="0" y1="13" x2="20" y2="13"/>
+      </svg>
+    </button>
+
+    <a href="index.html" class="wordmark">
+      <span class="wordmark-main">Passage Secret</span>
+      <span class="wordmark-sub">The Archive</span>
+    </a>
+
+    <a href="index.html#bag" class="icon-btn" aria-label="Shopping bag">
+      <svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1">
+        <rect x="1.5" y="5" width="13" height="11.5"/>
+        <path d="M5 5V3.5a3 3 0 0 1 6 0V5"/>
+      </svg>
+      <span id="bag-count">0</span>
+    </a>
+  </header>
+
+  <!-- Slide-Out Hamburger Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="nav-drawer" aria-hidden="true">
+    <div>
+      <button class="icon-btn" id="close-menu" aria-label="Close navigation">Close</button>
+      <nav class="drawer-nav" aria-label="Archive categories">
+        <a href="clothing.html" class="active">Clothing</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="objects.html">Objects</a>
+      </nav>
+    </div>
+
+    <div>
+      <div class="drawer-secondary">
+        <button onclick="location.href='index.html#shipping'">Shipping &amp; Returns</button>
+        <button onclick="location.href='index.html#newsletter'">Newsletter</button>
+        <button onclick="location.href='index.html#contact'">Contact</button>
+      </div>
+      <div style="margin-top: 1.5rem;">
+        <!-- Keyhole & Wild Rose Emblem (20px x 30px) -->
+        <svg width="20" height="30" viewBox="0 0 20 30" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M10 2a5.5 5.5 0 0 0-3.2 9.95L5.2 27h9.6l-1.6-15.05A5.5 5.5 0 0 0 10 2Z"/>
+          <path d="M10 24V11"/>
+          <path d="M10 17c-2.2 0-3.5-1.5-3.5-3 1.8 0 3.5 1.2 3.5 3Z"/>
+          <circle cx="10" cy="9" r="2.2"/>
+        </svg>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Category Gallery -->
+  <main class="archive-container">
+    <header class="category-header">
+      <h1 class="category-title">Clothing</h1>
+      <p class="category-epigraph">Garments found behind quiet doors, catalogued by cut and provenance.</p>
+    </header>
+
+    <section class="archive-grid" aria-label="Curated vintage clothing">
+      <!-- Example Archive Item 1 -->
+      <article class="piece-card" data-piece='{
+        "id": "psa-cl-001",
+        "title": "André Courrèges Couture Future Coat",
+        "era": "Circa 1967",
+        "origin": "Sourced in Lyon, France",
+        "price": "€1,450",
+        "alt": "1960s André Courrèges Couture Future ivory wool gabardine coat with contrast welt seams photographed in natural light",
+        "images": ["images/courreges-coat-1.jpg", "images/courreges-coat-2.jpg"],
+        "description": "Structured A-line coat in heavyweight ivory wool gabardine from André Courrèges Couture Future, Paris. Features signature architectural welt seaming, covered snap closures, and silk organza lining.",
+        "specs": ["Label: Courrèges Paris — Couture Future", "Material: 100% Wool Gabardine", "Measurements: Shoulders 38cm · Chest 46cm · Length 94cm", "Condition: Very good archival condition; faint age patina near hem"]
+      }'>
+        <div class="piece-frame">
+          <img src="images/courreges-coat-1.jpg" alt="1960s André Courrèges Couture Future ivory wool gabardine coat with contrast welt seams photographed in natural light" loading="lazy">
+        </div>
+        <div class="piece-meta">
+          <div>
+            <h2 class="piece-title">André Courrèges Couture Future Coat</h2>
+            <p class="piece-era">Circa 1967 · Lyon</p>
+          </div>
+          <span class="piece-price">€1,450</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Full-Screen Piece Inspection Overlay -->
+  <div class="detail-modal" id="detail-modal" role="dialog" aria-modal="true">
+    <div style="max-width:920px;margin:0 auto 1rem;display:flex;justify-content:flex-end;">
+      <button class="icon-btn" id="close-detail">Close [×]</button>
+    </div>
+    <div class="detail-inner" id="detail-content"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html#shipping">Shipping</a>
+      <a href="index.html#returns">Returns</a>
+      <a href="index.html#conditions">Conditions</a>
+      <a href="index.html#newsletter">Newsletter</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <div class="emblem-wrap">
+      <svg width="20" height="30" viewBox="0 0 20 30" fill="none" stroke="currentColor" stroke-width="1" aria-label="Passage Secret Keyhole Emblem">
+        <path d="M10 2a5.5 5.5 0 0 0-3.2 9.95L5.2 27h9.6l-1.6-15.05A5.5 5.5 0 0 0 10 2Z"/>
+        <path d="M10 24V11"/>
+        <path d="M10 17c-2.2 0-3.5-1.5-3.5-3 1.8 0 3.5 1.2 3.5 3Z"/>
+        <circle cx="10" cy="9" r="2.2"/>
+      </svg>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
