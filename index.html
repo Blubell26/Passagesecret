@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Passage Secret — Rare French Vintage Clothing, Accessories &amp; Objects</title>
   <meta name="description" content="Curated rare French vintage clothing, accessories, and objects handpicked across France." />
+  <link rel="canonical" href="https://passagesecret.fr/" />
   <link rel="icon" type="image/svg+xml" href="emblem.svg" />
 
-  <!-- Editorial Google Fonts -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
 
   <!-- Structured Data for Google Search Discovery -->
   <script type="application/ld+json">
@@ -18,7 +19,7 @@
     "@context": "https://schema.org",
     "@type": "Store",
     "name": "Passage Secret",
-    "description": "Curated rare French vintage beautiful clothing, accessories, and objects sourced across France.",
+    "description": "Curated rare French vintage clothing, accessories, and objects sourced across France.",
     "url": "https://passagesecret.fr"
   }
   </script>
@@ -30,18 +31,15 @@
       --bg-card: #EFECE6;
       --ink-espresso: #1E1B18;
       --ink-muted: #6B635B;
+      --ink-soft: #8a847d;
       --hairline: rgba(30, 27, 24, 0.14);
       --font-serif: 'Cormorant Garamond', Georgia, serif;
       --font-sans: 'Inter', -apple-system, sans-serif;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-        body {
+    body {
       background-color: var(--bg-parchment);
       color: var(--ink-espresso);
       font-family: var(--font-serif);
@@ -52,13 +50,9 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    a { color: inherit; text-decoration: none; }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    /* Minimalist Top Header */
+    /* Top header */
     .topbar {
       display: flex;
       align-items: center;
@@ -68,11 +62,7 @@
       z-index: 20;
     }
 
-    .topbar-left {
-      display: flex;
-      align-items: center;
-      gap: 1.1rem;
-    }
+    .topbar-left { display: flex; align-items: center; gap: 1.1rem; }
 
     .menu-btn {
       background: none;
@@ -91,29 +81,28 @@
       height: 1.4px;
       background-color: var(--ink-espresso);
     }
-    
-.brand-title {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.7rem;
-  font-weight: 300;
-  letter-spacing: 0.01em;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.65rem;
-}
 
-.brand-subtitle {
-  font-family: var(--font-sans);
-  font-style: normal;
-  font-size: 0.56rem;
-  font-weight: 400;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
-}
+    .brand-title {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.7rem;
+      font-weight: 300;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.65rem;
+    }
 
+    .brand-subtitle {
+      font-family: var(--font-sans);
+      font-style: normal;
+      font-size: 0.56rem;
+      font-weight: 400;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
 
     .bag-link {
       position: relative;
@@ -139,17 +128,18 @@
       font-size: 0.65rem;
     }
 
-    /* Center Interactive Tap-to-Cycle Photo Stage */
-  .hero-stage {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.5rem 6vw;
-}
+    /* Center photo stage */
+    .hero-stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem 6vw;
+    }
 
+    .hero-stage.reading { align-items: flex-start; }
 
-     .cycle-frame {
+    .cycle-frame {
       width: 100%;
       max-width: 540px;
       position: relative;
@@ -172,10 +162,7 @@
       font-size: 1.05rem;
     }
 
-    .slide.active {
-      display: flex;
-      animation: fadeSlide 0.45s ease;
-    }
+    .slide.active { display: flex; animation: fadeSlide 0.45s ease; }
 
     .slide img {
       width: 100%;
@@ -185,29 +172,18 @@
       display: block;
     }
 
-     .slide.diptych {
-   gap: 0;
- }
+    .slide.diptych { gap: 0; }
 
- .slide.diptych img {
-   width: 50%;
-   aspect-ratio: 3 / 4.2;
-   object-fit: cover;
- }
-
-
-    @keyframes fadeSlide {
-      from { opacity: 0; }
-      to { opacity: 1; }
+    .slide.diptych img {
+      width: 50%;
+      aspect-ratio: 3 / 4.2;
+      object-fit: cover;
     }
 
+    @keyframes fadeSlide { from { opacity: 0; } to { opacity: 1; } }
 
-    /* Quiet Tracked-Out Footer Links */
-    footer {
-  padding: 0.6rem 6vw 1.2rem;
-  text-align: center;
-}
-
+    /* Footer */
+    footer { padding: 0.6rem 6vw 1.2rem; text-align: center; }
 
     .footer-links {
       display: flex;
@@ -224,14 +200,8 @@
       line-height: 1.9;
     }
 
-    .footer-links span.sep {
-      color: var(--ink-muted);
-    }
-
-    .footer-links a:hover,
-    .footer-links button:hover {
-      opacity: 0.6;
-    }
+    .footer-links span.sep { color: var(--ink-muted); }
+    .footer-links a:hover, .footer-links button:hover { opacity: 0.6; }
 
     .footer-links button {
       background: none;
@@ -243,12 +213,9 @@
       cursor: pointer;
     }
 
-   .footer-emblem {
-  margin-top: 0.85rem;
-  opacity: 0.75;
-}
+    .footer-emblem { margin-top: 0.85rem; opacity: 0.75; }
 
-    /* Slide-Out Hamburger Drawer */
+    /* Slide-out drawer */
     .drawer-overlay {
       position: fixed;
       inset: 0;
@@ -259,10 +226,7 @@
       z-index: 40;
     }
 
-    .drawer-overlay.open {
-      opacity: 1;
-      pointer-events: auto;
-    }
+    .drawer-overlay.open { opacity: 1; pointer-events: auto; }
 
     .nav-drawer {
       position: fixed;
@@ -281,9 +245,7 @@
       justify-content: space-between;
     }
 
-    .nav-drawer.open {
-      transform: translateX(0);
-    }
+    .nav-drawer.open { transform: translateX(0); }
 
     .drawer-close {
       background: none;
@@ -315,10 +277,7 @@
       transition: opacity 0.2s ease;
     }
 
-    .drawer-menu a:hover {
-      opacity: 0.55;
-    }
-
+    .drawer-menu a:hover { opacity: 0.55; }
 
     .drawer-sub {
       margin-top: 2.5rem;
@@ -346,59 +305,42 @@
       text-align: left;
     }
 
-    .drawer-quote {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 0.95rem;
-      color: var(--ink-muted);
-      line-height: 1.5;
-    }
-
-        /* Inline Center Stage for Shipping, Returns & Newsletter */
+    /* Shipping / Returns / Conditions / Newsletter page */
     .info-stage {
       display: none;
       width: 100%;
-      max-width: 440px;
-      text-align: center;
-      padding: 1.5rem 0 2.5rem;
+      max-width: 560px;
+      text-align: left;
+      padding: 1rem 0 3rem;
     }
 
-    .info-stage.active {
-      display: block;
-      animation: fadeSlide 0.45s ease;
-    }
+    .info-stage.active { display: block; animation: fadeSlide 0.45s ease; }
 
     .info-stage h3 {
       font-family: var(--font-sans);
-      font-size: 0.72rem;
-      font-weight: 400;
-      letter-spacing: 0.24em;
+      font-size: 1rem;
+      font-weight: 300;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
+      text-align: center;
       color: var(--ink-muted);
-      margin-bottom: 1.4rem;
+      margin-bottom: 1.6rem;
     }
 
     .info-stage p {
       font-family: var(--font-sans);
-      font-size: 0.84rem;
+      font-size: 0.95rem;
       font-weight: 300;
-      line-height: 1.9;
-      color: var(--ink-muted);
-      margin-bottom: 2.2rem;
+      line-height: 2.3;
+      letter-spacing: 0.04em;
+      color: var(--ink-soft);
+      margin-bottom: 2.6rem;
     }
 
-    .info-stage p em {
-      font-style: italic;
-    }
+    .info-stage p em { font-style: italic; }
+    .info-stage p a { text-decoration: underline; }
 
-    .newsletter-intro {
-      font-family: var(--font-serif) !important;
-      font-style: italic;
-      font-size: 1.15rem !important;
-      line-height: 1.75 !important;
-      color: var(--ink-espresso) !important;
-      margin-bottom: 1.8rem !important;
-    }
+    .info-stage .centered { text-align: center; }
 
     .info-stage input {
       width: 100%;
@@ -426,11 +368,13 @@
       text-transform: uppercase;
       cursor: pointer;
     }
+
+    .close-wrap { text-align: center; }
   </style>
 </head>
 <body>
 
-  <!-- Slide-Out Hamburger Drawer -->
+  <!-- Slide-out drawer -->
   <div class="drawer-overlay" id="overlay"></div>
   <aside class="nav-drawer" id="drawer" aria-hidden="true">
     <div>
@@ -441,25 +385,24 @@
         <li><a href="objects.html">Objects</a></li>
       </ul>
       <ul class="drawer-sub">
-        <li><button onclick="openInfoModal('shipping')">Shipping &amp; Returns</button></li>
-        <li><button onclick="openInfoModal('newsletter')">Newsletter</button></li>
+        <li><button onclick="openInfo('shipping')">Shipping &amp; Returns</button></li>
+        <li><button onclick="openInfo('newsletter')">Newsletter</button></li>
         <li><a href="mailto:bonjour@passagesecret.fr">Contact</a></li>
       </ul>
     </div>
     <div style="opacity: 0.75; padding-bottom: 0.5rem;">
-  <svg width="20" height="30" viewBox="0 0 64 96" fill="none" stroke="#1E1B18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 10 C 21.5 10, 14 18, 14 28 C 14 34.5, 17.5 40.2, 22.8 43.2 L 17.5 82 C 17.2 84.2, 18.9 86, 21.1 86 L 42.9 86 C 45.1 86, 46.8 84.2, 46.5 82 L 41.2 43.2 C 46.5 40.2, 50 34.5, 50 28 C 50 18, 42.5 10, 32 10 Z" />
-    <path d="M32 76 C 31.5 62, 32.8 48, 32 34" />
-    <path d="M32 62 C 26 60, 23.5 55.5, 25 53 C 27.5 54.5, 30.5 58, 32 62 Z" />
-    <path d="M32 51 C 38 49, 40.5 44.5, 39 42 C 36.5 43.5, 33.5 47, 32 51 Z" />
-    <path d="M32 34 C 27.5 33.5, 26.5 28.5, 29 24.5 C 30.5 26.5, 31.5 28, 32 29.5 C 32.5 28, 33.5 26.5, 35 24.5 C 37.5 28.5, 36.5 33.5, 32 34 Z" />
-    <path d="M29.8 26.2 C 31.2 24.5, 32.8 24.5, 34.2 26.2" />
-  </svg>
-</div>
-
+      <svg width="20" height="30" viewBox="0 0 64 96" fill="none" stroke="#1E1B18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M32 10 C 21.5 10, 14 18, 14 28 C 14 34.5, 17.5 40.2, 22.8 43.2 L 17.5 82 C 17.2 84.2, 18.9 86, 21.1 86 L 42.9 86 C 45.1 86, 46.8 84.2, 46.5 82 L 41.2 43.2 C 46.5 40.2, 50 34.5, 50 28 C 50 18, 42.5 10, 32 10 Z" />
+        <path d="M32 76 C 31.5 62, 32.8 48, 32 34" />
+        <path d="M32 62 C 26 60, 23.5 55.5, 25 53 C 27.5 54.5, 30.5 58, 32 62 Z" />
+        <path d="M32 51 C 38 49, 40.5 44.5, 39 42 C 36.5 43.5, 33.5 47, 32 51 Z" />
+        <path d="M32 34 C 27.5 33.5, 26.5 28.5, 29 24.5 C 30.5 26.5, 31.5 28, 32 29.5 C 32.5 28, 33.5 26.5, 35 24.5 C 37.5 28.5, 36.5 33.5, 32 34 Z" />
+        <path d="M29.8 26.2 C 31.2 24.5, 32.8 24.5, 34.2 26.2" />
+      </svg>
+    </div>
   </aside>
 
-  <!-- Minimalist Top Header -->
+  <!-- Top header -->
   <header class="topbar">
     <div class="topbar-left">
       <button class="menu-btn" id="openBtn" aria-label="Open menu">
@@ -467,10 +410,9 @@
         <span></span>
         <span></span>
       </button>
-            <span class="brand-title" onclick="goToSlide(0)">
+      <span class="brand-title" onclick="goToSlide(0)">
         Passage Secret <span class="brand-subtitle">The Archive</span>
       </span>
-
     </div>
 
     <a href="mailto:bonjour@passagesecret.fr?subject=Acquisition%20Inquiry" class="bag-link" aria-label="Inquire">
@@ -482,55 +424,54 @@
     </a>
   </header>
 
-  <!-- Center Single Photo Frame (Tap to Flip Through Images) -->
-  <main class="hero-stage">
+  <!-- Center stage: photos (tap to flip) or info page -->
+  <main class="hero-stage" id="heroStage">
     <div class="cycle-frame" id="cycleFrame" onclick="nextSlide()" role="button" tabindex="0" aria-label="Tap to view next photograph">
-      
-                        <!-- 1. Opening Diptych: The Passage & The Rose-Garden Objects -->
+
+      <!-- 1. Opening diptych -->
       <div class="slide diptych active">
         <img src="images/IMG_1735.jpeg" alt="Black and white French stone archway passage with a cat" style="filter: grayscale(100%) contrast(1.05);">
         <img src="images/IMG_8198.jpeg" alt="Iridescent shells and pink botanical print on French Toile de Jouy">
       </div>
 
-       <!-- 2. Single Photo: Weathered "HO E L ART" Brocante Facade -->
+      <!-- 2. Brocante facade -->
       <div class="slide">
         <img src="images/IMG_1744.jpeg" alt="Weathered ochre French brocante antique shop facade with wooden shutters">
       </div>
 
-      <!-- 3. Single Photo: Black-and-White Canal Café Tables -->
+      <!-- 3. Canal café tables -->
       <div class="slide">
         <img src="images/IMG_6674.jpeg" alt="Quiet French canal side cafe tables under plane trees in black and white">
       </div>
 
-      <!-- 4. Single Photo: Pastel Stained-Glass Light & Chandelier -->
+      <!-- 4. Stained glass and chandelier -->
       <div class="slide">
         <img src="images/IMG_2922.jpeg" alt="Pastel rose and blue stained glass light and crystal chandelier in French church">
       </div>
 
-      <!-- 5. Single Photo: Wooden Roulotte Caravan Under the Trees -->
+      <!-- 5. Roulotte caravan -->
       <div class="slide">
         <img src="images/IMG_8065.jpeg" alt="Vintage painted wooden French roulotte caravan parked under summer trees">
       </div>
 
-
     </div>
-      <div class="info-stage" id="infoStage"></div>
+    <div class="info-stage" id="infoStage"></div>
   </main>
 
-  <!-- Quiet Tracked-Out Footer Links -->
+  <!-- Footer links -->
   <footer>
     <div class="footer-links">
-      <button onclick="openInfoModal('shipping')">Shipping</button>
+      <button onclick="openInfo('shipping')">Shipping</button>
       <span class="sep">/</span>
-      <button onclick="openInfoModal('shipping')">Returns</button>
+      <button onclick="openInfo('returns')">Returns</button>
       <span class="sep">/</span>
-      <button onclick="openInfoModal('shipping')">Conditions</button>
+      <button onclick="openInfo('conditions')">Conditions</button>
       <span class="sep">/</span>
-      <button onclick="openInfoModal('newsletter')">Newsletter</button>
+      <button onclick="openInfo('newsletter')">Newsletter</button>
       <span class="sep">/</span>
       <a href="mailto:bonjour@passagesecret.fr">Contact</a>
     </div>
-        <div class="footer-emblem">
+    <div class="footer-emblem">
       <svg width="20" height="30" viewBox="0 0 64 96" fill="none" stroke="#1E1B18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="M32 10 C 21.5 10, 14 18, 14 28 C 14 34.5, 17.5 40.2, 22.8 43.2 L 17.5 82 C 17.2 84.2, 18.9 86, 21.1 86 L 42.9 86 C 45.1 86, 46.8 84.2, 46.5 82 L 41.2 43.2 C 46.5 40.2, 50 34.5, 50 28 C 50 18, 42.5 10, 32 10 Z" />
         <path d="M32 76 C 31.5 62, 32.8 48, 32 34" />
@@ -548,8 +489,9 @@
     const drawer = document.getElementById('drawer');
     const overlay = document.getElementById('overlay');
     const slides = document.querySelectorAll('.slide');
-    const modalBackdrop = document.getElementById('modalBackdrop');
-    const modalBody = document.getElementById('modalBody');
+    const frame = document.getElementById('cycleFrame');
+    const stage = document.getElementById('infoStage');
+    const hero = document.getElementById('heroStage');
 
     let currentSlide = 0;
 
@@ -564,47 +506,62 @@
     overlay.addEventListener('click', () => toggleMenu(false));
 
     function goToSlide(index) {
+      closeInfo();
       slides[currentSlide].classList.remove('active');
       currentSlide = (index + slides.length) % slides.length;
       slides[currentSlide].classList.add('active');
     }
 
-    function nextSlide() {
-      goToSlide(currentSlide + 1);
-    }
+    function nextSlide() { goToSlide(currentSlide + 1); }
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowRight') nextSlide();
       if (e.key === 'ArrowLeft') goToSlide(currentSlide - 1);
+      if (e.key === 'Escape') { toggleMenu(false); closeInfo(); }
     });
 
-    function openInfoModal(type) {
+    const policyHTML = `
+      <h3>Shipping</h3>
+      <p>All domestic and European orders are shipped through La Poste Colissimo with tracking. All international orders ship through DHL Express. We are not responsible for items being lost in shipment, nor when items are marked delivered via tracking but the item is not found by the recipient. Please note that with international orders outside the EU, your purchase may be subject to customs fees, duties, or taxes that you will need to pay upon receiving your order. We are not responsible for any fees concerning customs, duties, or taxes with any purchase. Once the item has left our hands, it is in the care of La Poste or DHL, and all following action will need to be taken directly with the carrier. If for any reason a package is returned to us due to an incorrect address or unclaimed delivery, the shipping fee will have to be paid again in order to send the package out a second time.</p>
+
+      <h3>Returns</h3>
+      <p>All items are <em>FINAL SALE</em>. Every piece is rare and thoughtfully selected. Measurements, quality, material, and natural-light photographs are listed in the description of every item to ensure each piece is represented fully. Vintage and antique items may carry slight imperfections due to age and previous wear—please appreciate these pieces for their character.</p>
+
+      <h3>Conditions</h3>
+      <p>Each object in the archive is singular and offered in authentic vintage or antique condition. Detailed measurements and condition notes are provided prior to dispatch; please write to <a href="mailto:bonjour@passagesecret.fr">bonjour@passagesecret.fr</a> with any questions regarding fit, patina, or provenance before acquiring a piece.</p>`;
+
+    // Replace YOUR_FORM_URL with the form address from Buttondown, MailerLite or Formspree
+    const newsletterHTML = `
+      <h3>Newsletter</h3>
+      <p class="centered">Receive a dispatch whenever rare pieces are uncovered in France, before they enter the public catalog.</p>
+      <form class="centered" action="YOUR_FORM_URL" method="post">
+        <input type="email" name="email" placeholder="Your email address" required aria-label="Your email address">
+        <br>
+        <button type="submit" class="newsletter-pill-btn">Subscribe</button>
+      </form>`;
+
+    function openInfo(type) {
       toggleMenu(false);
-            if (type === 'shipping') {
-        modalBody.innerHTML = `
-          <h3>Shipping</h3>
-          <p>All domestic and European orders are shipped through La Poste Colissimo with tracking. All international orders ship through DHL Express. We are not responsible for items being lost in shipment, nor when items are delivered via tracking but item is not found by recipient.</p>
-          <p>Please note with international orders your purchase may be subject to customs fees, duties, or taxes that you will need to pay upon receiving your order. We are not responsible for any fees concerning customs, duties, or taxes with any purchase.</p>
-          <p>Once the item has left our hands, it is in the hands of La Poste/DHL and all following action will need to be taken with La Poste/DHL. If for any reason a package is returned to us (incorrect address/unclaimed/etc) the shipping fee will have to be paid again in order to get the package sent out again.</p>
-          <h3 style="margin-top: 1.5rem;">Returns</h3>
-          <p>All items are FINAL SALE. Every item is rare and thoughtfully selected. Measurements, quality, material, and photos are all listed in descriptions of every item to ensure the item is being represented fully. Vintage items may have slight imperfections due to age and previous wear, please appreciate these items for their character.</p>
-        `;
-              
-      } else if (type === 'newsletter') {
-        modalBody.innerHTML = `
-          <h3>Newsletter</h3>
-          <p>Receive a dispatch whenever rare pieces are uncovered in France, before they enter the public catalog.</p>
-          <form action="mailto:bonjour@passagesecret.fr" method="post" enctype="text/plain">
-            <input type="email" name="email" class="newsletter-input" placeholder="Your email address" required />
-            <button type="submit" class="btn-submit">Subscribe</button>
-          </form>
-        `;
+      stage.innerHTML = (type === 'newsletter' ? newsletterHTML : policyHTML) +
+        '<div class="close-wrap"><button class="newsletter-pill-btn" onclick="closeInfo()">Close</button></div>';
+      frame.style.display = 'none';
+      stage.classList.add('active');
+      hero.classList.add('reading');
+      window.scrollTo(0, 0);
+
+      // Jump to the section that was clicked
+      if (type === 'returns' || type === 'conditions') {
+        const heads = stage.querySelectorAll('h3');
+        const target = type === 'returns' ? heads[1] : heads[2];
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
-      modalBackdrop.classList.add('open');
     }
 
-    function closeModal() {
-      modalBackdrop.classList.remove('open');
+    function closeInfo() {
+      stage.classList.remove('active');
+      stage.innerHTML = '';
+      hero.classList.remove('reading');
+      frame.style.display = 'flex';
     }
   </script>
 
