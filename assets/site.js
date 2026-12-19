@@ -110,18 +110,61 @@ function renderBag() {
   bagItemsEl.innerHTML = selection.map(item => {
     total += Number(item.price || 0);
     return `
-      <div class="bag-item">
-        <img src="${item.image}" alt="${item.title}">
-        <div class="bag-item-info">
-          <div>
-            <div class="bag-item-title">${item.title}</div>
-            <div class="bag-item-meta">${item.era} · ${item.displayPrice}</div>
+      <div class="bag-item-wrap">
+        <div class="bag-item-delete-bg" onclick="removeFromBag('${item.id}')">Remove</div>
+        <div class="bag-item" data-item-id="${item.id}">
+          <img src="${item.image}" alt="${item.title}">
+          <div class="bag-item-info">
+            <div>
+              <div class="bag-item-title">${item.title}</div>
+              <div class="bag-item-meta">${item.era} · ${item.displayPrice}</div>
+            </div>
+            <button class="bag-remove" onclick="removeFromBag('${item.id}')">Remove</button>
           </div>
-          <button class="bag-remove" onclick="removeFromBag('${item.id}')">Remove</button>
         </div>
       </div>
     `;
   }).join('');
+
+  // Attach touch swipe-left gesture to each bag item
+  bagItemsEl.querySelectorAll('.bag-item').forEach(row => {
+    let startX = 0;
+    let currentX = 0;
+    let isDragging = false;
+    const id = row.dataset.itemId;
+
+    row.addEventListener('touchstart', (e) => {
+      startX = e.touches[0].clientX;
+      currentX = 0;
+      isDragging = true;
+      row.classList.add('swiping');
+    }, { passive: true });
+
+    row.addEventListener('touchmove', (e) => {
+      if (!isDragging) return;
+      const diff = e.touches[0].clientX - startX;
+      if (diff < 0) {
+        currentX = Math.max(diff, -140);
+        row.style.transform = `translateX(${currentX}px)`;
+      }
+    }, { passive: true });
+
+    row.addEventListener('touchend', () => {
+      if (!isDragging) return;
+      isDragging = false;
+      row.classList.remove('swiping');
+      if (currentX <= -105) {
+        // Full swipe removes immediately
+        row.style.transform = 'translateX(-100%)';
+        setTimeout(() => removeFromBag(id), 200);
+      } else if (currentX <= -45) {
+        // Half swipe snaps open to reveal Remove button
+        row.style.transform = 'translateX(-88px)';
+      } else {
+        row.style.transform = 'translateX(0)';
+      }
+    });
+  });
 
   if (bagTotalEl) bagTotalEl.textContent = `€${total.toLocaleString('en-US')}`;
   if (bagFooterEl) bagFooterEl.style.display = 'block';
