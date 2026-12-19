@@ -19,8 +19,8 @@ description: "Original 1975–1979 Parisian boutique cylindrical apothecary bott
 specs:
   - "House: Creed Paris — Parfumeur Tailleur de père en fils depuis 1760"
   - "Edition: 38, Av. Pierre-1er-de-Serbie, Paris (Pre-barcode era, base mold « 1 »)"
-  - "Volume & Concentration: 75 ml Eau de Toilette · 90% Vol. (approx. 55% fill remaining)"
-  - "Composition: Original 1948 discontinued formula with oakmoss, Haitian vetiver root, and ambergris"
+  - "Volume & Concentration: 75 ml Eau de Toilette · 90% Vol. (approx. 65% fill remaining)"
+  - "Composition: Original 1948 discontinued formula rich with natural oakmoss, Haitian vetiver root, and tinctured ambergris. Classic 1970s ~90° EDT formulation opens with that signature crisp, high-alcohol vintage flash before softening into a deeply macerated, rich, and unspoiled drydown."
   - "Condition: Gold-tone atomizer sprays cleanly; intact gilt front label and crisp back glass screen-printing"
 ---
 
