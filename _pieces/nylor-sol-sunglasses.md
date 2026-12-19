@@ -6,7 +6,7 @@ origin: "France"
 price: "€250"
 price_eur: 250
 status: available
-date: 2026-12-20
+date: 2026-12-19
 images:
   - images/nylor-sol-1.jpg
   - images/nylor-sol-2.jpg
