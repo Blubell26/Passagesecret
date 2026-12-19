@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{% assign list = site.pieces | where: "section", page.section | sort: "date" | reverse %}
+<div class="archive-wrap">
+  <div class="category-heading">
+    <h1>{{ page.heading }}</h1>
+    {% if page.intro %}<p class="category-intro">{{ page.intro }}</p>{% endif %}
+  </div>
+
+  {% if list.size > 0 %}
+  <div class="archive-grid">
+    {% for p in list %}
+    <a class="archive-item" href="{{ p.url }}">
+      <div class="archive-thumb">
+        <img src="/{{ p.images[0] }}" alt="{{ p.alt | escape }}" loading="lazy">
+      </div>
+      <div class="archive-caption">
+        <div>
+          <h2 class="archive-name">{{ p.title }}</h2>
+          <p class="archive-era">{{ p.era }} · {{ p.origin }}</p>
+        </div>
+        <span class="archive-price">{% if p.status == 'sold' %}Archived{% else %}{{ p.price }}{% endif %}</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="category-intro">New pieces are being prepared.</p>
+  {% endif %}
+</div>
