@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passage Secret — Rare French Vintage Clothing, Accessories &amp; Objects</title>
+  <meta name="description" content="Curated rare French vintage clothing, accessories, and objects handpicked across France." />
+  <link rel="icon" type="image/svg+xml" href="emblem.svg" />
+
+  <!-- Editorial Google Fonts -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <!-- Structured Data for Google Search Discovery -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Passage Secret",
+    "description": "Curated rare French vintage clothing, accessories, and objects sourced across France.",
+    "url": "https://passagesecret.fr"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-parchment: #FAF8F5;
+      --bg-drawer: #F4F0E8;
+      --bg-card: #EFECE6;
+      --ink-espresso: #1E1B18;
+      --ink-muted: #6B635B;
+      --hairline: rgba(30, 27, 24, 0.14);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-parchment);
+      color: var(--ink-espresso);
+      font-family: var(--font-serif);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Minimalist Top Header */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.4rem 5vw;
+      position: relative;
+      z-index: 20;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+    }
+
+    .menu-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.4rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      width: 24px;
+    }
+
+    .menu-btn span {
+      display: block;
+      width: 100%;
+      height: 1.4px;
+      background-color: var(--ink-espresso);
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.75rem;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+    }
+
+    .bag-link {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 36px;
+    }
+
+    .bag-link svg {
+      width: 28px;
+      height: 32px;
+      stroke: var(--ink-espresso);
+      fill: none;
+      stroke-width: 1.4;
+    }
+
+    .bag-count {
+      position: absolute;
+      top: 13px;
+      font-family: var(--font-sans);
+      font-size: 0.65rem;
+    }
+
+    /* Center Interactive Tap-to-Cycle Photo Stage */
+    .hero-stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem 6vw 1.5rem;
+    }
+
+    .cycle-frame {
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 3 / 4.1;
+      background-color: var(--bg-card);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.45s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      color: var(--ink-muted);
+      font-style: italic;
+      font-size: 1.05rem;
+      background-color: var(--bg-card);
+    }
+
+    .slide.active {
+      opacity: 1;
+      z-index: 2;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Quiet Tracked-Out Footer Links */
+    footer {
+      padding: 1.2rem 6vw 2.6rem;
+      text-align: center;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink-espresso);
+      max-width: 420px;
+      margin: 0 auto;
+      line-height: 1.9;
+    }
+
+    .footer-links span.sep {
+      color: var(--ink-muted);
+    }
+
+    .footer-links a:hover,
+    .footer-links button:hover {
+      opacity: 0.6;
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      font: inherit;
+      letter-spacing: inherit;
+      text-transform: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    .footer-emblem {
+      margin-top: 1.4rem;
+      opacity: 0.75;
+    }
+
+    /* Slide-Out Hamburger Drawer */
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(30, 27, 24, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      z-index: 40;
+    }
+
+    .drawer-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .nav-drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: min(340px, 84vw);
+      background-color: var(--bg-drawer);
+      border-right: 1px solid var(--hairline);
+      padding: 2rem 2.2rem;
+      transform: translateX(-100%);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 50;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .nav-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-close {
+      background: none;
+      border: none;
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      cursor: pointer;
+      align-self: flex-start;
+      margin-bottom: 2.5rem;
+    }
+
+    .drawer-menu {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.45rem;
+    }
+
+    .drawer-menu a {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+    }
+
+    .drawer-menu a:hover {
+      font-style: italic;
+      opacity: 0.7;
+    }
+
+    .drawer-sub {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--hairline);
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .drawer-sub button {
+      background: none;
+      border: none;
+      font: inherit;
+      letter-spacing: inherit;
+      text-transform: inherit;
+      color: inherit;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .drawer-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* Info Modal for Shipping / Newsletter */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(30, 27, 24, 0.35);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--bg-parchment);
+      border: 1px solid var(--hairline);
+      max-width: 480px;
+      width: 100%;
+      padding: 2.2rem;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1.2rem;
+      right: 1.4rem;
+      background: none;
+      border: none;
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      cursor: pointer;
+    }
+
+    .modal-card h3 {
+      font-size: 1.6rem;
+      font-weight: 400;
+      margin-bottom: 0.75rem;
+    }
+
+    .modal-card p {
+      color: var(--ink-muted);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .newsletter-input {
+      width: 100%;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid var(--ink-espresso);
+      background: transparent;
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 0.8rem;
+      background: var(--ink-espresso);
+      color: var(--bg-parchment);
+      border: 1px solid var(--ink-espresso);
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Slide-Out Hamburger Drawer -->
+  <div class="drawer-overlay" id="overlay"></div>
+  <aside class="nav-drawer" id="drawer" aria-hidden="true">
+    <div>
+      <button class="drawer-close" id="closeBtn">&times; Close</button>
+      <ul class="drawer-menu">
+        <li><a href="clothing.html">Clothing</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="objects.html">Objects</a></li>
+      </ul>
+      <ul class="drawer-sub">
+        <li><button onclick="openInfoModal('shipping')">Shipping &amp; Returns</button></li>
+        <li><button onclick="openInfoModal('newsletter')">Newsletter</button></li>
+        <li><a href="mailto:bonjour@passagesecret.fr">Contact</a></li>
+      </ul>
+    </div>
+    <p class="drawer-quote">&ldquo;Towards the door we never opened / Into the rose-garden.&rdquo;</p>
+  </aside>
+
+  <!-- Minimalist Top Header -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-btn" id="openBtn" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <span class="brand-title" onclick="goToSlide(0)">Passage Secret</span>
+    </div>
+
+    <a href="mailto:bonjour@passagesecret.fr?subject=Acquisition%20Inquiry" class="bag-link" aria-label="Inquire">
+      <svg viewBox="0 0 28 32">
+        <path d="M9 10V7a5 5 0 0 1 10 0v3" />
+        <path d="M4 10h20l2 19H2L4 10z" />
+      </svg>
+      <span class="bag-count">0</span>
+    </a>
+  </header>
+
+  <!-- Center Single Photo Frame (Tap to Flip Through Images) -->
+  <main class="hero-stage">
+    <div class="cycle-frame" id="cycleFrame" onclick="nextSlide()" role="button" tabindex="0" aria-label="Tap to view next photograph">
+      
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <!-- <img src="images/photo-01.jpg" alt="1960s André Courrèges Couture Future Coat in natural light"> -->
+        <span>01 / 04 &mdash; Tap to flip<br><br>(1960s Courrèges Couture Future Coat)</span>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <!-- <img src="images/photo-02.jpg" alt="Vintage French Nylor Sol Rimless Sunglasses"> -->
+        <span>02 / 04 &mdash; Tap to flip<br><br>(Vintage French Nylor Sol Sunglasses)</span>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <!-- <img src="images/photo-03.jpg" alt="Antique 19th century French apothecary perfume bottle"> -->
+        <span>03 / 04 &mdash; Tap to flip<br><br>(XIXe French Apothecary Perfume Flacon)</span>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="slide">
+        <!-- <img src="images/photo-04.jpg" alt="Sunlit French stone courtyard and vintage finds"> -->
+        <span>04 / 04 &mdash; Tap to flip<br><br>(Travel Still from France)</span>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Quiet Tracked-Out Footer Links -->
+  <footer>
+    <div class="footer-links">
+      <button onclick="openInfoModal('shipping')">Shipping</button>
+      <span class="sep">/</span>
+      <button onclick="openInfoModal('shipping')">Returns</button>
+      <span class="sep">/</span>
+      <button onclick="openInfoModal('shipping')">Conditions</button>
+      <span class="sep">/</span>
+      <button onclick="openInfoModal('newsletter')">Newsletter</button>
+      <span class="sep">/</span>
+      <a href="mailto:bonjour@passagesecret.fr">Contact</a>
+    </div>
+    <div class="footer-emblem">
+      <img src="emblem.svg" alt="Passage Secret Emblem" width="18" height="27" />
+    </div>
+  </footer>
+
+  <!-- Modal for Footer Info -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">&times; Close</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    const openBtn = document.getElementById('openBtn');
+    const closeBtn = document.getElementById('closeBtn');
+    const drawer = document.getElementById('drawer');
+    const overlay = document.getElementById('overlay');
+    const slides = document.querySelectorAll('.slide');
+    const modalBackdrop = document.getElementById('modalBackdrop');
+    const modalBody = document.getElementById('modalBody');
+
+    let currentSlide = 0;
+
+    function toggleMenu(isOpen) {
+      drawer.classList.toggle('open', isOpen);
+      overlay.classList.toggle('open', isOpen);
+      drawer.setAttribute('aria-hidden', !isOpen);
+    }
+
+    openBtn.addEventListener('click', () => toggleMenu(true));
+    closeBtn.addEventListener('click', () => toggleMenu(false));
+    overlay.addEventListener('click', () => toggleMenu(false));
+
+    function goToSlide(index) {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (index + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+
+    function nextSlide() {
+      goToSlide(currentSlide + 1);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') goToSlide(currentSlide - 1);
+    });
+
+    function openInfoModal(type) {
+      toggleMenu(false);
+      if (type === 'shipping') {
+        modalBody.innerHTML = `
+          <h3>Shipping, Returns &amp; Conditions</h3>
+          <p><strong>Shipping:</strong> All pieces are dispatched from France via tracked and insured Colissimo or international courier within 2–4 business days.</p>
+          <p><strong>Condition:</strong> Each object is an authentic vintage or antique find and carries the gentle patina of its era. Detailed measurements and natural-light photographs are provided prior to dispatch.</p>
+          <p><strong>Returns:</strong> Because every item is singular, please write to bonjour@passagesecret.fr with any sizing or condition questions before acquiring.</p>
+        `;
+      } else if (type === 'newsletter') {
+        modalBody.innerHTML = `
+          <h3>Newsletter</h3>
+          <p>Receive a quiet dispatch whenever rare pieces are uncovered in France, before they enter the public catalog.</p>
+          <form action="mailto:bonjour@passagesecret.fr" method="post" enctype="text/plain">
+            <input type="email" name="email" class="newsletter-input" placeholder="Your email address" required />
+            <button type="submit" class="btn-submit">Subscribe</button>
+          </form>
+        `;
+      }
+      modalBackdrop.classList.add('open');
+    }
+
+    function closeModal() {
+      modalBackdrop.classList.remove('open');
+    }
+  </script>
+
+</body>
+</html>
