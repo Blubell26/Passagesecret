@@ -168,7 +168,11 @@ function renderBag() {
 
   if (bagTotalEl) bagTotalEl.textContent = `€${total.toLocaleString('en-US')}`;
   if (bagFooterEl) bagFooterEl.style.display = 'block';
-
+if (bagCheckoutBtn) {
+  bagCheckoutBtn.textContent = selection.length > 1
+    ? 'Request Combined Acquisition'
+    : 'Request Acquisition';
+}
   const subject = encodeURIComponent(
     selection.length === 1
       ? `Acquisition Inquiry: ${selection[0].title}`
