@@ -104,7 +104,7 @@ function renderBag() {
     bagItemsEl.innerHTML = '<p class="bag-empty">Your archive selection is empty.</p>';
     if (bagFooterEl) bagFooterEl.style.display = 'none';
     return;
-  }
+}
 
   let total = 0;
   bagItemsEl.innerHTML = selection.map(item => {
@@ -210,3 +210,17 @@ if (addToBagBtn) {
 }
 
 renderBag();
+
+// Piece page thumbnail switcher
+const pieceMainImg = document.getElementById('pieceMainImg');
+const pieceThumbBtns = document.querySelectorAll('.piece-thumb-btn');
+
+if (pieceMainImg && pieceThumbBtns.length > 0) {
+  pieceThumbBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      pieceMainImg.src = btn.dataset.src;
+      pieceThumbBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+}
