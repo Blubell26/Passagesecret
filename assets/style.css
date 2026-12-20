@@ -534,8 +534,10 @@ footer { padding: 0.6rem 6vw 1.2rem; text-align: center; }
   width: 58px;
   height: 58px;
   object-fit: contain;
+  object-position: center;
   background-color: var(--bg-card);
   flex-shrink: 0;
+  align-self: center;
 }
 
 .bag-item-info {
