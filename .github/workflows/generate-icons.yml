@@ -1,1 +1,28 @@
+name: Generate Favicons
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render SVG to PNG and ICO
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin python3-pil
+          rsvg-convert -w 180 -h 180 emblem.svg -o apple-touch-icon.png
+          rsvg-convert -w 48 -h 48 emblem.svg -o favicon-48.png
+          python3 -c "from PIL import Image; Image.open('favicon-48.png').save('favicon.ico', format='ICO', sizes=[(48, 48)])"
+          rm favicon-48.png
+      - name: Commit icons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@github.com"
+          git add apple-touch-icon.png favicon.ico
+          git commit -m "Add generated favicons" || exit 0
+          git push
 
