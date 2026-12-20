@@ -2,6 +2,14 @@
 layout: default
 ---
 <article class="piece-page">
+  <nav class="piece-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | append: page.section | append: '/' | relative_url }}">{{ page.section }}</a>
+    <span>&rsaquo;</span>
+    <span>{{ page.title }}</span>
+  </nav>
+
+  <h1 class="piece-title-top">{{ page.title }}</h1>
+
   <div class="piece-grid">
     <div class="piece-gallery">
       <div class="piece-main-frame">
@@ -19,7 +27,6 @@ layout: default
     </div>
 
     <div class="piece-details">
-      <h1>{{ page.title }}</h1>
       <p class="piece-meta-line">{{ page.era }} · Sourced in {{ page.origin }} · {% if page.status == 'sold' %}Archived{% else %}{{ page.price }}{% endif %}</p>
       <p class="piece-copy">{{ page.description }}</p>
       {% if content != blank %}
