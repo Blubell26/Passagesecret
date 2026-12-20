@@ -405,22 +405,26 @@
       </svg>
     </div>
   </aside>
-  <!-- Right slide-out Selection Bag drawer -->
+  
+    <!-- Right slide-out Selection Bag drawer -->
   <aside class="bag-drawer" id="bagDrawer" aria-hidden="true">
-    <div class="bag-drawer-header">
-      <span class="bag-drawer-title">Your Selection</span>
-      <button class="drawer-close" id="closeBagBtn" style="margin-bottom:0;">&times; Close</button>
-    </div>
-    <div class="bag-items" id="bagItems"></div>
-    <div class="bag-footer" id="bagFooter" style="display:none;">
-      <div class="bag-subtotal-row">
-        <span>Subtotal</span>
-        <span id="bagTotal">€0</span>
+    <div style="display:flex;flex-direction:column;height:100%;">
+      <div class="bag-header">
+        <span class="bag-title">Selection</span>
+        <button class="drawer-close" id="closeBagBtn" style="margin:0;">&times; Close</button>
       </div>
-      <p class="bag-note">Shipping via Colissimo (EU) or DHL Express (International) confirmed by email.</p>
-      <a href="#" class="bag-checkout-btn" id="bagCheckoutBtn">Complete Selection via Email</a>
+      <div class="bag-items" id="bagItems"></div>
+      <div class="bag-footer" id="bagFooter" style="display:none;">
+        <div class="bag-total-row">
+          <span>Subtotal</span>
+          <span id="bagTotal">€0</span>
+        </div>
+        <p class="bag-note">All pieces are final sale · Combined Colissimo or DHL Express shipping confirmed by email.</p>
+        <a class="newsletter-pill-btn" id="bagCheckoutBtn" href="#" style="width:100%;text-align:center;">Request Combined Acquisition</a>
+      </div>
     </div>
   </aside>
+
 
   <!-- Top header -->
   <header class="topbar">
