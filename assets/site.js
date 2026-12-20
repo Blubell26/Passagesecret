@@ -77,21 +77,21 @@ let selection = JSON.parse(localStorage.getItem('psa_selection') || '[]');
 
 function toggleBag(isOpen) {
   if (!bagDrawer) return;
-  if (isOpen) {
-    selection = JSON.parse(localStorage.getItem('psa_selection') || '[]');
-    renderBag();
-    if (typeof toggleMenu === 'function') toggleMenu(false);
-  }
+  if (isOpen && typeof toggleMenu === 'function') toggleMenu(false);
   bagDrawer.classList.toggle('open', isOpen);
   if (typeof overlay !== 'undefined' && overlay) overlay.classList.toggle('open', isOpen);
   bagDrawer.setAttribute('aria-hidden', !isOpen);
 }
 
+function saveSelection() {
+  localStorage.setItem('psa_selection', JSON.stringify(selection));
+  renderBag();
+}
+
 function removeFromBag(id) {
-  selection = JSON.parse(localStorage.getItem('psa_selection') || '[]')
-    .filter(item => String(item.id) !== String(id));
+  selection = selection.filter(item => item.id !== id);
   saveSelection();
-  if (addToBagBtn && String(addToBagBtn.dataset.id) === String(id)) {
+  if (addToBagBtn && addToBagBtn.dataset.id === id) {
     addToBagBtn.textContent = 'Add to Bag';
   }
 }
@@ -104,14 +104,14 @@ function renderBag() {
     bagItemsEl.innerHTML = '<p class="bag-empty">Your archive selection is empty.</p>';
     if (bagFooterEl) bagFooterEl.style.display = 'none';
     return;
-}
+  }
 
   let total = 0;
   bagItemsEl.innerHTML = selection.map(item => {
     total += Number(item.price || 0);
     return `
       <div class="bag-item-wrap">
-              <div class="bag-item-delete-bg" data-remove-id="${item.id}">Remove</div>
+        <div class="bag-item-delete-bg" onclick="removeFromBag('${item.id}')">Remove</div>
         <div class="bag-item" data-item-id="${item.id}">
           <img src="${item.image}" alt="${item.title}">
           <div class="bag-item-info">
@@ -119,20 +119,12 @@ function renderBag() {
               <div class="bag-item-title">${item.title}</div>
               <div class="bag-item-meta">${item.era} · ${item.displayPrice}</div>
             </div>
-            <button type="button" class="bag-remove" data-remove-id="${item.id}">Remove</button>
+            <button class="bag-remove" onclick="removeFromBag('${item.id}')">Remove</button>
           </div>
         </div>
       </div>
     `;
   }).join('');
-
-  bagItemsEl.querySelectorAll('[data-remove-id]').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      removeFromBag(btn.dataset.removeId);
-    });
-  });
-
 
   // Attach touch swipe-left gesture to each bag item
   bagItemsEl.querySelectorAll('.bag-item').forEach(row => {
@@ -216,14 +208,6 @@ if (addToBagBtn) {
     toggleBag(true);
   });
 }
-window.addEventListener('pageshow', () => {
-  selection = JSON.parse(localStorage.getItem('psa_selection') || '[]');
-  renderBag();
-  if (addToBagBtn) {
-    const inBag = selection.some(item => String(item.id) === String(addToBagBtn.dataset.id));
-    addToBagBtn.textContent = inBag ? 'In Your Selection' : 'Add to Bag';
-  }
-});
 
 renderBag();
 
