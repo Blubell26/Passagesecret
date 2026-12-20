@@ -3,8 +3,8 @@ title: "André Courrèges Couture Future Space Age Belted Wool Coat"
 section: clothing
 era: "Late 1960s – Early 1970s"
 origin: "France"
-price: "€1,450"
-price_eur: 1450
+price: "€820"
+price_eur: 820
 status: available
 images:
   - images/courreges-coat-1.jpg
