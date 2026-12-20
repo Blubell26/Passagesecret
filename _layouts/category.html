@@ -2,13 +2,8 @@
 layout: default
 ---
 {% assign list = site.pieces | where: "section", page.section | sort: "date" | reverse %}
-<div class="archive-wrap">
-  <div class="category-heading">
-    <h1>{{ page.heading }}</h1>
-    {% if page.intro %}<p class="category-intro">{{ page.intro }}</p>{% endif %}
-  </div>
-
-  {% if list.size > 0 %}
+  <div class="archive-wrap">
+ {% if list.size > 0 %}
   <div class="archive-grid">
     {% for p in list %}
     <a class="archive-item" href="{{ p.url | relative_url }}">
