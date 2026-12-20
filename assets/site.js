@@ -224,3 +224,14 @@ if (pieceMainImg && pieceThumbBtns.length > 0) {
     });
   });
 }
+
+window.addEventListener('pageshow', () => {
+  selection = JSON.parse(localStorage.getItem('psa_selection') || '[]');
+  renderBag();
+  if (addToBagBtn) {
+    addToBagBtn.textContent = selection.some(item => item.id === addToBagBtn.dataset.id)
+      ? 'In Your Selection'
+      : 'Add to Bag';
+  }
+});
+
