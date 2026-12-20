@@ -3,11 +3,21 @@ layout: default
 ---
 <article class="piece-page">
   <div class="piece-grid">
-    <div class="piece-photos">
-      {% for img in page.images %}
-      <img src="{{ img | relative_url }}" alt="{{ page.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
-      {% endfor %}
+    <div class="piece-gallery">
+      <div class="piece-main-frame">
+        <img id="pieceMainImg" src="{{ page.images[0] | relative_url }}" alt="{{ page.alt | escape }}">
+      </div>
+      {% if page.images.size > 1 %}
+      <div class="piece-thumbs">
+        {% for img in page.images %}
+        <button type="button" class="piece-thumb-btn{% if forloop.first %} active{% endif %}" data-src="{{ img | relative_url }}" aria-label="View photograph {{ forloop.index }}">
+          <img src="{{ img | relative_url }}" alt="{{ page.alt | escape }}" loading="lazy">
+        </button>
+        {% endfor %}
+      </div>
+      {% endif %}
     </div>
+
     <div class="piece-details">
       <h1>{{ page.title }}</h1>
       <p class="piece-meta-line">{{ page.era }} · Sourced in {{ page.origin }} · {% if page.status == 'sold' %}Archived{% else %}{{ page.price }}{% endif %}</p>
