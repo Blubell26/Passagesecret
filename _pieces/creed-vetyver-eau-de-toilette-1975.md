@@ -9,9 +9,9 @@ status: available
 date: 2026-12-19
 images:
   - images/IMG_5046.jpeg
-  - images/IMG_5046.jpeg
-  - images/IMG_5046.jpeg
-  - images/IMG_5046.jpeg
+  - images/IMG_5048.jpeg
+  - images/IMG_5053.jpeg
+  - images/IMG_5054.jpeg
   - images/IMG_5046.jpeg
   - images/IMG_5046.jpeg
 alt: "Vintage 1975–1979 Creed Vetyver Eau de Toilette 75ml cylindrical glass apothecary bottle with 38 Av. Pierre-1er-de-Serbie Paris gold-bordered label"
