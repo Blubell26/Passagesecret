@@ -2,7 +2,7 @@
 layout: piece
 title: "Grassart Antique 1878 French Gilt-Edged Pocket Poetry Book"
 section: objects
-era: "1870s"
+era: "1878"
 origin: "LA ROCHELLE"
 price: "€145"
 price_eur: 145
