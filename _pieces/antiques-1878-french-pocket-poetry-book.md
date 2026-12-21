@@ -1,6 +1,6 @@
 ---
 layout: piece
-title: "1878 Grassart Recueil de Poésies pour les Jours de Naissance"
+title: "1878 Grassart Antique 1878 French Gilt-Edged Pocket Poetry Book"
 category: objects
 era: "1878"
 price: 145
