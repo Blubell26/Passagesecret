@@ -25,6 +25,9 @@ specs:
   - "Condition: 19th-century patina with light rubbing to spine caps and corners; clean, intact text block"
 ---
 
-Printed in Paris in 1878 by Grassart, Libraire-Éditeur at 2, rue de la Paix, this intimate 19th-century pocket volume—*Recueil de Poésies pour les Jours de Naissance* was conceived as a keepsake birthday anthology. Its terracotta cloth cover is stamped in black and gold with Victor Hugo's famous verse: *"Les lois de nos destins sur terre, Dieu les écrit."*
+Printed in Paris in 1878 by Grassart, Libraire-Éditeur at 2, rue de la Paix—steps from Place Vendôme—this intimate 19th-century pocket volume (*Recueil de Poésies pour les Jours de Naissance*) emerged from one of Paris's most distinctive literary circles. Founded by Georges Grassart, the house was the premier Parisian publisher for the French Protestant aristocracy and cosmopolitan European salons, renowned for refined English-to-French literary translations and poetic keepsake editions.
 
-Opening to celadon-green endpapers and a printed presentation leaf inscribed *"Offert en témoignage d'affection à Madame la Princesse A. S. par Mlles N. C. d'O."*, the volume retains all three luminous gilt page edges and original ribbon marker. Preserved with authentic late-19th-century wear along the spine ends and subtle surface marks to the boards, it remains a poetic, tactile artifact of Belle Époque Parisian literary culture.
+Compiled by the two sisters **Mlles N. C. d'O.**—who also translated Victorian historical novels for Grassart in the 1870s, following the Second Empire and early Third Republic custom of aristocratic women publishing under initials—the volume opens to celadon-green endpapers and a printed dedication leaf inscribed *"Offert en témoignage d'affection à Madame la Princesse A. S. par Mlles N. C. d'O."*
+
+Bound in terracotta cloth stamped in black and gold with Victor Hugo's verse—*"Les lois de nos destins sur terre, Dieu les écrit"*—the book retains all three luminous gilt page edges and its original ribbon marker. Preserved with honest late-19th-century patina along the spine ends and subtle surface marks to the boards, it remains a poetic, tactile artifact of 1870s Parisian literary culture.
+
