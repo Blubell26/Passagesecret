@@ -3,8 +3,8 @@ layout: piece
 title: "1878 Grassart Recueil de Poésies pour les Jours de Naissance"
 category: objects
 era: "1878"
-price: 140
-display_price: "€140"
+price: 145
+display_price: "€145"
 description: "Antique 1878 French pocket poetry book published in Paris by Grassart, 2 rue de la Paix, in gilt terracotta cloth with gilt edges and aristocratic dedication."
 specs:
   - "Publisher: Grassart, Libraire-Éditeur, 2 rue de la Paix, Paris (1878)"
@@ -12,12 +12,12 @@ specs:
   - "Binding: Original blind-stamped and gilt terracotta cloth, gilt page edges, celadon green endpapers"
   - "Condition: 19th-century patina with light rubbing to spine caps and corners; clean, intact text block"
 images:
-  - "images/recueil-1878-front.jpeg"
-  - "images/recueil-1878-gilt-edges.jpeg"
-  - "images/recueil-1878-title-page.jpeg"
-  - "images/recueil-1878-dedication.jpeg"
-  - "images/recueil-1878-spine.jpeg"
-  - "images/recueil-1878-back.jpeg"
+  - "images/IMG_5025.jpeg"
+  - "images/IMG_5025.jpeg"
+  - "images/IMG_5025.jpeg"
+  - "images/IMG_5025.jpeg"
+  - "images/IMG_5025.jpeg"
+  - "images/IMG_5025.jpeg"
 ---
 
 Printed in Paris in 1878 by Grassart, Libraire-Éditeur at 2, rue de la Paix, this intimate 19th-century pocket volume—*Recueil de Poésies pour les Jours de Naissance* was conceived as a keepsake birthday anthology. Its terracotta cloth cover is stamped in black and gold with Victor Hugo's famous verse: *"Les lois de nos destins sur terre, Dieu les écrit."*
