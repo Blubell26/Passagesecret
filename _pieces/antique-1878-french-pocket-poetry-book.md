@@ -13,11 +13,12 @@ specs:
   - "Condition: 19th-century patina with light rubbing to spine caps and corners; clean, intact text block"
 images:
   - "images/IMG_5025.jpeg"
-  - "images/IMG_5025.jpeg"
-  - "images/IMG_5025.jpeg"
-  - "images/IMG_5025.jpeg"
-  - "images/IMG_5025.jpeg"
-  - "images/IMG_5025.jpeg"
+  - "images/IMG_5028.jpeg"
+  - "images/IMG_5029.jpeg"
+  - "images/IMG_5030.jpeg"
+  - "images/IMG_5031.jpeg"
+  - "images/IMG_5032.jpeg"
+  - "images/IMG_5027.jpeg"
 ---
 
 Printed in Paris in 1878 by Grassart, Libraire-Éditeur at 2, rue de la Paix, this intimate 19th-century pocket volume—*Recueil de Poésies pour les Jours de Naissance* was conceived as a keepsake birthday anthology. Its terracotta cloth cover is stamped in black and gold with Victor Hugo's famous verse: *"Les lois de nos destins sur terre, Dieu les écrit."*
