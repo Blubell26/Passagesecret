@@ -25,4 +25,4 @@ specs:
 
 Authentic 1950s French *NYLOR-SOL* cat-eye sunglasses crafted by Essel (Made in France). Preserved in unworn New Old Stock (NOS) condition, this mid-century time capsule is engraved *NYLOR SOL* alongside vintage hallmarks inside the bridge.
 
-The bright rolled-gold cat-eye browline showcases Essel's patented Nylor mounting—suspending the lower edge of the lenses with a nearly invisible nylon thread. Fitted with their original deep green mineral glass sun lenses (100% scratch-free and crystal clear) and accompanied by their original pebbled tan snap case. Note that one clear plastic nose pad detached during archival storage and can be replaced effortlessly at any local optician.
+The bright rolled-gold cat-eye browline showcases Essel's patented Nylor mounting—suspending the lower edge of the lenses with a nearly invisible nylon thread. Fitted with their original deep green mineral glass sun lenses (100% scratch-free and crystal clear) and accompanied by their original neat pebbled tan snap case. 
