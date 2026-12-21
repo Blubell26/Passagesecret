@@ -18,10 +18,10 @@ images:
 alt: "Late 1960s André Courrèges Couture Future cream wool belted Space Age coat with white rectangular buckle, chunky white zipper, and four-hole rimmed buttons"
 description: "An architectural late 1960s André Courrèges belted coat from the landmark Couture Future ready-to-wear line, introduced in 1967 to translate the house's geometric Space Age codes for everyday movement. Cut in crisp creamy virgin wool twill (Modèle / Style 712), it balances sharp industrial hardware with fluid tailoring."
 specs:
-  - "House & Label: André Courrèges Paris — Couture Future · Made in France (Size 00)"
-  - "Era & Provenance: Late 1960s – Early 1970s · Sourced in France"
+  - "House & Label: André Courrèges Paris — Couture Future · Made in France”
+  - "Era & Provenance: Late 1960s – Early 1970s · Sourced in South of France"
   - "Size: Courrèges 00 (fits approximately FR 34–36 / XS–S; verify against flat measurements below)"
-  - "Measurements (taken flat): Shoulders XX cm · Chest (pit-to-pit) XX cm · Total back length XX cm"
+  - "Measurements (taken flat): Raglan Shoulders 43 cm · Chest (pit-to-pit) 47 cm · Total back length 109 cm"
   - "Materials: Heavyweight cream wool melton exterior; ivory satin-weave rayon full lining"
   - "Hardware & Construction: Off-center white-coated metal zipper, hand-sewn metal press snaps at the collar and belt, four-hole white rimmed buttons, and self-belt with white rectangular buckle. Structured shoulder yoke, centre-back seam, and gently flared mid-calf hem."
   - "Condition: Good vintage condition with clean, unstained underarms. It rested on a hanger for decades; crisp wool exterior with one missing collar button (small thread mark on upper chest). The delicate ivory satin lining shows age-related seam splitting and fraying at the armholes and neckline, alongside faint storage spots."
