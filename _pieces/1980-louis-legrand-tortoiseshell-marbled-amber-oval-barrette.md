@@ -9,8 +9,8 @@ price_eur: 55
 status: available
 date: 2026-12-21
 images:
-  - images/louis-legrand-barrette-front.jpeg
-  - images/louis-legrand-barrette-back.jpeg
+  - images/5035.jpeg
+  - images/5036.jpeg
 alt: "Vintage 1980s Louis Legrand Paris oval hair barrette in glossy marbled amber and tortoiseshell cellulose acetate"
 description: "Sculptural vintage oval hair barrette by Louis Legrand Paris (Made in France), crafted from hand-polished marbled burnt-amber and mahogany cellulose acetate with a nickel-plated French automatic spring clasp."
 specs:
