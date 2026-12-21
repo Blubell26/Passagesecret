@@ -1,6 +1,6 @@
 ---
 layout: piece
-title: "1878 Grassart Antique 1878 French Gilt-Edged Pocket Poetry Book"
+title: "1878 Grassart Antique French Gilt-Edged Pocket Poetry Book"
 section: objects
 era: "1878"
 origin: "LA ROCHELLE"
