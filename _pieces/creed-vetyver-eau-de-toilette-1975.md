@@ -22,7 +22,7 @@ specs:
   - "Edition: 38, Av. Pierre-1er-de-Serbie, Paris (Pre-barcode era, base mold « 1 »)"
   - "Volume & Concentration: 75 ml Eau de Toilette · 90% Vol. (approx. 65% fill remaining)"
   - "Composition: Original 1948 discontinued formula rich with natural oakmoss, Haitian vetiver root, and tinctured ambergris. Classic 1970s ~90° EDT formulation opens with that signature crisp, high-alcohol vintage flash before softening into a deeply macerated, rich, and unspoiled drydown."
-  - "Condition: Gold-tone atomizer sprays cleanly; intact gilt front label and crisp back glass screen-printing"
+  - "Condition: Gold-tone atomizer sprays cleanly; intact gilt front label and back glass screen-printing"
 ---
 
 Original 1975–1979 vintage collector cylindrical apothecary bottle of Creed Vetyver Eau de Toilette (75 ml – 90% Vol.). This early Parisian boutique edition features the historic "38, Av. Pierre-1er-de-Serbie, Paris" address on the front gilt-bordered label and the "Parfumeur Tailleur de père en fils depuis 1760" royal warrant print screen-printed directly onto the glass reverse, with a raised glassmaker mold number « 1 » at the base from the pre-barcode era.
