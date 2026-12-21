@@ -12,7 +12,7 @@ images:
   - images/IMG_5109.jpeg
   - images/IMG_5110.jpeg
   - images/IMG_5108.jpeg
-  - images/IMG_5109.jpeg
+  - images/IMG_5107.jpeg
   - images/IMG_5109.jpeg
   - images/IMG_5109.jpeg
   - images/IMG_5109.jpeg
