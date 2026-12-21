@@ -8,7 +8,7 @@ price_eur: 280
 status: available
 date: 2026-12-19
 images:
-  - images/IMG_4951.jpeg
+  - images/IMG_5062.jpeg
   - images/IMG_4953.jpeg
   - images/IMG_4954.jpeg
   - images/IMG_4955.jpeg
