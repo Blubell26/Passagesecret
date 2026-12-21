@@ -13,8 +13,7 @@ images:
   - images/IMG_5110.jpeg
   - images/IMG_5108.jpeg
   - images/IMG_5106.jpeg
-  - images/IMG_5107.jpeg
-  - images/IMG_5109.jpeg
+  - images/IMG_5092.jpeg
   - images/IMG_5111.jpeg
 alt: "Late 1960s André Courrèges Couture Future cream wool belted Space Age coat with white rectangular buckle, chunky white zipper, and four-hole rimmed buttons"
 description: "An architectural late 1960s André Courrèges belted coat from the landmark Couture Future ready-to-wear line, introduced in 1967 to translate the house's geometric Space Age codes for everyday movement. Cut in crisp creamy virgin wool twill (Modèle / Style 712), it balances sharp industrial hardware with fluid tailoring."
