@@ -29,5 +29,6 @@ specs:
   - "Hardware & Construction: Off-center white-coated metal zipper, hand-sewn metal press snaps at the collar and belt, four-hole white rimmed buttons, and self-belt with white rectangular buckle. Structured shoulder yoke, centre-back seam, and gently flared mid-calf hem."
   - "Condition: Good vintage condition with clean, unstained underarms. It rested on a hanger for decades; crisp wool exterior with one missing collar button (small thread mark on upper chest). The delicate ivory satin lining shows age-related seam splitting and fraying at the armholes and neckline, alongside faint storage spots."
 ---
+An architectural late 1960s André Courrèges belted coat from the landmark Couture Future ready-to-wear line, introduced in 1967 to translate the house's geometric Space Age codes for everyday movement. Cut in crisp creamy virgin wool twill (Modèle / Style 712), it balances sharp industrial hardware with fluid tailoring.
 
 Inside, the coat retains its original woven *courrèges paris couture future made in france* label with circled size mark 00 alongside its French care tag.
