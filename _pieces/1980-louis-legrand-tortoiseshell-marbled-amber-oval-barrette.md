@@ -3,7 +3,7 @@ layout: piece
 title: "1980s Louis Legrand Paris Marbled Amber Oval Barrette"
 section: accessories
 era: "1970s – 1980s"
-origin: "Paris, France"
+origin: "Limoges, France"
 price: "€55"
 price_eur: 55
 status: available
