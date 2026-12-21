@@ -12,8 +12,9 @@ images:
   - images/IMG_5048.jpeg
   - images/IMG_5053.jpeg
   - images/IMG_5054.jpeg
-  - images/IMG_5046.jpeg
-  - images/IMG_5046.jpeg
+  - images/IMG_5056.jpeg
+  - images/IMG_5057.jpeg
+  - images/IMG_5058.jpeg
 alt: "Vintage 1975–1979 Creed Vetyver Eau de Toilette 75ml cylindrical glass apothecary bottle with 38 Av. Pierre-1er-de-Serbie Paris gold-bordered label"
 description: "Original 1975–1979 Parisian boutique cylindrical apothecary bottle of Creed Vetyver Eau de Toilette (75 ml · 90% Vol.), bearing the historic 38, Av. Pierre-1er-de-Serbie, Paris address and pre-barcode mold number 1."
 specs:
