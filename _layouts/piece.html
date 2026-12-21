@@ -63,7 +63,7 @@ layout: default
     "url": {{ site.url | append: page.url | jsonify }},
     "priceCurrency": "EUR",
     "price": "{{ page.price_eur }}",
-    "availability": "{% if page.status == 'sold' %}https://schema.org{% else %}https://schema.org{% endif %}"
+    "availability": "{% if page.status == 'sold' %}https://schema.org/SoldOut{% else %}https://schema.org/InStock{% endif %}"
   }
 }
 </script>
