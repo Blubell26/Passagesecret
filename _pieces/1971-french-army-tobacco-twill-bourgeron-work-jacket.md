@@ -4,8 +4,8 @@ title: "1971 French Army Tobacco Cotton Twill Bourgeron Work Jacket"
 section: clothing
 era: "1971"
 origin: "bezièrs"
-price: "€125"
-price_eur: 125
+price: "€185"
+price_eur: 185
 status: available
 date: 2026-12-22
 images:
