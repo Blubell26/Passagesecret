@@ -8,7 +8,7 @@ price_eur: 45
 status: available
 date: 2026-12-22
 images:
-  - images/IMG_xxxx.jpeg
+  - images/IMG_5125.jpeg
 alt: "Pair of vintage 1950s cream nylon jersey wrist-length dress gloves with three raised dorsal pintuck ribs on warm parchment background"
 description: "Classic mid-century wrist-length dress gloves in soft cream nylon jersey, tailored with three raised dorsal pintuck ribs along the back of each hand and clean, unembellished cuffs."
 specs:
