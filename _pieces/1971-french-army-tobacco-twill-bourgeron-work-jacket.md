@@ -10,7 +10,7 @@ status: available
 date: 2026-12-22
 images:
   - images/IMG_5198.jpeg
-  - images/IMG_5199.jpeg
+  - images/IMG_5254.jpeg
   - images/IMG_5202.jpeg
   - images/IMG_5205.jpeg
   - images/IMG_5206.jpeg
