@@ -14,7 +14,7 @@ description: "Classic mid-century wrist-length dress gloves in soft cream nylon 
 specs:
   - "Era & Provenance: Circa 1950s – Early 1960s · France"
   - "Materials: Soft matte nylon jersey knit"
-  - "Size & Measurements: [Marked size e.g. 6.5 / 7] · Total length [XX.X cm], palm width [X.X cm]"
+  - "Size & Measurements: Size not stated · Approximate size woman Medium"
   - "Condition: Very good vintage condition; clean cream tone free of yellowing, with crisp pintuck stitching and gentle stretch"
 ---
 
