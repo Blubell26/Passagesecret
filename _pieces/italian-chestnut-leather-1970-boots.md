@@ -1,5 +1,5 @@
 ---
-title: "1970s Italian Chestnut Leather Riding Boots (Size 37.5 / Fits 38)"
+title: "1970s Italian Chestnut Leather Riding Boots"
 section: clothing
 era: "1970s"
 origin: "Bologna, Italy"
