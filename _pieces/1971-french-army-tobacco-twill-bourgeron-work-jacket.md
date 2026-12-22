@@ -9,11 +9,11 @@ price_eur: 125
 status: available
 date: 2026-12-22
 images:
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
+  - images/IMG_5198.jpeg
+  - images/IMG_5199.jpeg
+  - images/IMG_5202.jpeg
+  - images/IMG_5205.jpeg
+  - images/IMG_5206.jpeg
 alt: "1971 French Army tobacco-brown cotton twill bourgeron work jacket with concealed placket, curved yokes, and stamped 100 85 7L 71 IPPCF military label"
 description: "An authentic 1971 French military issue tobacco-brown cotton twill work jacket (bourgeron / veste de travail) stamped 100 85 7L 71 / IPPCF along the interior lining, combining utilitarian service tailoring with sweeping Western-inspired curved yokes and a concealed fly-front button placket."
 specs:
