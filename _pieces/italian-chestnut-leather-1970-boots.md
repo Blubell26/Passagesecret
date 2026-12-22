@@ -2,7 +2,7 @@
 title: "1970s Italian Chestnut Leather Riding Boots (Size 37.5 / Fits 38)"
 section: clothing
 era: "1970s"
-origin: "Italy"
+origin: "Bologna, Italy"
 price: "€180"
 price_eur: 180
 status: available
