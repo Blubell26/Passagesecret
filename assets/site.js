@@ -6,6 +6,8 @@ const pageContent = document.getElementById('pageContent');
 const stage = document.getElementById('infoStage');
 const email = document.body.dataset.email;
 
+const BREVO_FORM_URL = 'https://24949c10.sibforms.com/serve/MUIFAA-Mg9LydgdEOwe7pYSiWKIXOVHKuCZEQntZLkzm-Slu63v-4T8NavGIKzQcqpAc5fmEkSBuTTsZHrM11-eD7TlV83VLsjWnjFQSf0gvj6DefJs6_UjwLm67t5CxQK1YtZDWn6uVpnI7p49e75ONAI4yDAlU03QmV0r8yUaupLgj9LsLLl2sQi5ueboaye0vnlbNQGguFX1XUA==';
+
 function toggleMenu(isOpen) {
   drawer.classList.toggle('open', isOpen);
   overlay.classList.toggle('open', isOpen);
@@ -30,14 +32,17 @@ const policyHTML = `
   <h3>Conditions</h3>
   <p>Please write to <a href="mailto:${email}">${email}</a> with any questions regarding fit, patina, or provenance before acquiring a piece.</p>`;
 
-// Replace YOUR_FORM_URL with the form address from Buttondown, MailerLite or Formspree
 const newsletterHTML = `
   <h3>Newsletter</h3>
   <p class="centered">Sign up below to be notified of New Arrivals, Sales, Updates, and More. Thank you for appreciating vintage and timeless beauty.</p>
-  <form class="centered" action="YOUR_FORM_URL" method="post">
-    <input type="email" name="email" placeholder="Your email address" required aria-label="Your email address">
+  <form id="newsletterForm" class="centered" action="${BREVO_FORM_URL}" method="post">
+    <input type="email" name="EMAIL" placeholder="Your email address" required aria-label="Your email address">
+    <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="locale" value="fr">
+    <input type="hidden" name="html_type" value="simple">
     <br>
     <button type="submit" class="newsletter-pill-btn">Subscribe</button>
+    <p id="newsletterStatus" class="centered" style="margin-top: 1rem;"></p>
   </form>`;
 
 function openInfo(type) {
@@ -47,6 +52,43 @@ function openInfo(type) {
   pageContent.style.display = 'none';
   stage.classList.add('active');
   window.scrollTo(0, 0);
+
+  if (type === 'newsletter') {
+    const newsletterForm = document.getElementById('newsletterForm');
+    const statusEl = document.getElementById('newsletterStatus');
+    if (newsletterForm) {
+      newsletterForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const emailInput = newsletterForm.querySelector('input[name="EMAIL"]');
+        const submitBtn = newsletterForm.querySelector('button[type="submit"]');
+        const subscriberEmail = emailInput ? emailInput.value.trim() : '';
+        if (!subscriberEmail) return;
+
+        if (submitBtn) submitBtn.disabled = true;
+        if (statusEl) statusEl.textContent = 'Subscribing…';
+
+        const formData = new FormData();
+        formData.append('EMAIL', subscriberEmail);
+        formData.append('email_address_check', '');
+        formData.append('locale', 'fr');
+        formData.append('html_type', 'simple');
+
+        try {
+          await fetch(BREVO_FORM_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            body: formData
+          });
+          emailInput.value = '';
+          if (statusEl) statusEl.textContent = 'Merci — you are subscribed to Passage Secret dispatches.';
+        } catch (err) {
+          if (statusEl) statusEl.textContent = `Unable to subscribe right now. Please write to ${email || 'bonjour@passagesecretarchive.com'}.`;
+        } finally {
+          if (submitBtn) submitBtn.disabled = false;
+        }
+      });
+    }
+  }
 
   if (type === 'returns' || type === 'conditions') {
     const heads = stage.querySelectorAll('h3');
@@ -168,11 +210,11 @@ function renderBag() {
 
   if (bagTotalEl) bagTotalEl.textContent = `€${total.toLocaleString('en-US')}`;
   if (bagFooterEl) bagFooterEl.style.display = 'block';
-if (bagCheckoutBtn) {
-  bagCheckoutBtn.textContent = selection.length > 1
-    ? 'Request Combined Acquisition'
-    : 'Request Acquisition';
-}
+  if (bagCheckoutBtn) {
+    bagCheckoutBtn.textContent = selection.length > 1
+      ? 'Request Combined Acquisition'
+      : 'Request Acquisition';
+  }
   const subject = encodeURIComponent(
     selection.length === 1
       ? `Acquisition Inquiry: ${selection[0].title}`
@@ -238,4 +280,3 @@ window.addEventListener('pageshow', () => {
       : 'Add to Bag';
   }
 });
-
