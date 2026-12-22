@@ -6,7 +6,7 @@ origin: "Bologna, Italy"
 price: "€180"
 price_eur: 180
 status: available
-date: 2026-12-22
+date: 2026-12-21
 images:
   - images/IMG_5145.jpeg
   - images/IMG_5144.jpeg
