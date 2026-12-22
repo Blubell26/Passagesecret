@@ -15,7 +15,7 @@ images:
   - images/IMG_5205.jpeg
   - images/IMG_5206.jpeg
 alt: "1971 French Army tobacco-brown cotton twill bourgeron work jacket with concealed placket, curved yokes, and stamped 100 85 7L 71 IPPCF military label"
-description: "An authentic 1971 French military issue tobacco-brown cotton twill work jacket (bourgeron / veste de travail) stamped 100 85 7L 71 / IPPCF along the interior lining, combining utilitarian service tailoring with sweeping Western-inspired curved yokes and a concealed fly-front button placket."
+description: "An authentic 1971 French military issue tobacco-brown cotton twill work jacket (bourgeron / veste de travail) stamped 100 85 7L 71 / IPPCF along the interior lining, combining utilitarian service tailoring with sweeping Western-inspired curved yokes and a concealed fly-front button placket. フランス軍 1971年製 ブルジュロン コットンツイル ワークジャケット。"
 specs:
   - "Issue & Label: French Military / Institutional Issue — Stamped 100 85 7L 71 / IPPCF"
   - "Era & Provenance: 1971 · Sourced in South of France"
@@ -28,3 +28,5 @@ specs:
 An authentic 1971 French military issue tobacco-brown cotton twill work jacket (*bourgeron* / *veste de travail*) stamped *100 85 7L 71 / IPPCF* along the interior lining, combining utilitarian service tailoring with sweeping Western-inspired curved yokes and a concealed fly-front button placket.
 
 Thoughtful construction details elevate the piece throughout: deep interior chest pockets outlined by crisp exterior topstitching, double-needle felled seams built for longevity, and softly pleated sleeves gathered into buttoned barrel cuffs. Worn oversized over fine knitwear or layered cleanly as a transitional chore coat, it carries the strong patina and character of genuine archival French workwear.
+
+フランス軍（Armée Française）1971年製の希少なコットンツイル・ブルジュロン（ワークジャケット）。日本への国際発送も承っております。
