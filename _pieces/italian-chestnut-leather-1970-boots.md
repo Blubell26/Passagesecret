@@ -11,13 +11,13 @@ images:
   - images/IMG_5145.jpeg
   - images/IMG_5144.jpeg
   - images/IMG_5143.jpeg
-alt: "Vintage 1970s Italian dark chestnut-brown calfskin leather riding boots with stitched ankle strap piping and low stacked leather heels"
+alt: "Vintage 1970s Italian dark chestnut-brown calfskin leather riding boots with stitched ankle strap piping and low stacked wooden heels"
 description: "Authentic 1970s Italian-made knee-high riding boots in supple dark chestnut-brown calfskin leather, featuring stitched ankle-strap piping, soft natural slouch at the ankle, low stacked block heels, and stamped Vero Cuoio leather soles (marked 37.5, fits like EU 38)."
 specs:
   - "Provenance: Made in Italy (sole stamped VERO CUOIO · MADE IN ITALY)"
   - "Era: Circa 1970s"
   - "Materials: Supple chestnut-brown full-grain calfskin upper, leather lining, stacked leather block heel, and leather sole fitted with protective ribbed rubber half-soles"
-  - "Size & Fit: Marked EU 37.5 (37½), fits true to an EU 38 · Heel height approx. [5–5.5 cm], shaft height [37 cm], top calf circumference [40 cm]"
+  - "Size & Fit: Marked EU 37.5 (37½), fits true to an EU 38 · Heel height approx. 5–5.5 cm, shaft height 37 cm, top calf circumference 40 cm"
   - "Condition: Very good vintage condition; rich broken-in leather patina with natural ankle creasing, light surface scuffs consistent with age, and protective rubber half-soles already applied"
 ---
 
