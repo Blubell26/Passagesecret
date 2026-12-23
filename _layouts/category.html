@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-{% assign list = site.pieces | where: "section", page.section | sort: "date" | reverse %}
+{% assign all = site.pieces | where: "section", page.section | sort: "date" | reverse %}
+{% assign available = all | where_exp: "p", "p.status != 'sold'" %}
+{% assign sold = all | where: "status", "sold" %}
+{% assign list = available | concat: sold %}
   <div class="archive-wrap">
  {% if list.size > 0 %}
   <div class="archive-grid">
