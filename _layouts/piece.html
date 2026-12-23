@@ -57,9 +57,14 @@ layout: default
   "name": {{ page.title | jsonify }},
   "description": {{ page.description | default: content | strip_html | strip_newlines | jsonify }},
   "image": [{% for img in page.images %}{{ site.url | append: '/' | append: img | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
-  "itemCondition": "https://schema.org",
+ "itemCondition": "https://schema.org/UsedCondition",
   "offers": {
     "@type": "Offer",
+    "hasMerchantReturnPolicy": {
+  "@type": "MerchantReturnPolicy",
+  "applicableCountry": "FR",
+  "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+},
     "url": {{ site.url | append: page.url | jsonify }},
     "priceCurrency": "EUR",
     "price": "{{ page.price_eur }}",
