@@ -10,10 +10,10 @@ status: available
 date: 2026-12-22
 images:
   - images/IMG_5198.jpeg
-  - images/IMG_5254.jpeg
   - images/IMG_5202.jpeg
   - images/IMG_5205.jpeg
   - images/IMG_5206.jpeg
+  - images/IMG_5254.jpeg
 alt: "1971 French Army tobacco-brown cotton twill bourgeron work jacket with concealed placket, curved yokes, and stamped 100 85 7L 71 IPPCF military label"
 description: "An original 1971 French military issue tobacco-brown cotton twill work jacket (bourgeron / veste de travail) stamped 100 85 7L 71 / IPPCF along the interior lining, combining utilitarian service tailoring with sweeping Western-inspired curved yokes and a concealed fly-front button placket. the exact mid-century French military silhouette that inspired heritage labels like Anatomica, Porter Classic, and Sugar Cane. フランス軍 1971年製 ブルジュロン コットンツイル ワークジャケット。"
 specs:
