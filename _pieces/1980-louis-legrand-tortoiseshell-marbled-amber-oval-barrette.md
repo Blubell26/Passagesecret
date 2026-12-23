@@ -17,7 +17,7 @@ specs:
   - "Maker: Louis Legrand Paris (stamped on reverse; clasp stamped MADE IN FRANCE)"
   - "Era & Provenance: Late 1970s – 1980s · France"
   - "Materials: Hand-polished marbled amber cellulose acetate (rhodoid) & nickel-plated French spring clasp"
-  - "Dimensions: [X.X cm] length × [X.X cm] width"
+  - "Dimensions: 9 cm length × 5 cm width"
   - "Condition: Very good vintage condition; high-gloss surface with light handling micro-scratches and a firm, smooth spring mechanism"
 ---
 
