@@ -30,7 +30,7 @@ const policyHTML = `
   <p>All items are <em>FINAL SALE</em>. Every piece in the archive is rare and thoughtfully selected. Measurements, quality, material, and photographs are listed in the description of every item to ensure each piece is represented fully. Vintage and antique items may carry slight imperfections due to age and previous wear—please appreciate these pieces for their character.</p>
 
   <h3>Conditions</h3>
-  <p>Once your final invoice and payment link (including shipping) have been issued, your selected piece(s) are placed on complimentary hold for 24 hours. If payment is not completed within this 24-hour window, the reservation is automatically cancelled and the piece(s) return to general availability.</p>
+  <p>Once your final invoice and payment link (including shipping) have been issued, your selected piece(s) are placed on complimentary hold for 24 hours. If payment is not completed within this 24-hour window, the reservation is automatically cancelled, the piece(s) return to general availability, and a new acquisition inquiry will be required.</p>
   <p>Please write to <a href="mailto:${email}">${email}</a> with any questions regarding fit, patina, or provenance before acquiring a piece.</p>`;
 
 const newsletterHTML = `
