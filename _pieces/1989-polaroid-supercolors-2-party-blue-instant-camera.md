@@ -1,6 +1,6 @@
 ---
 layout: piece
-title: 1989 Polaroid SuperColors 2 "Party Blue" Instant Camera
+title: 1989 Polaroid SuperColors 2 Party Blue Instant Camera
 section: objects
 era: Late 1980s (c. 1989)
 origin: United Kingdom / European Release
