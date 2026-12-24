@@ -20,7 +20,7 @@ specs:
   - "Issue & Label: Armée Française (French Military) — Stamped 100 85 7L 71 / IPPCF"
   - "Era & Provenance: 1971 · Sourced in South of France"
   - "Size: Tagged 100 85 (fits approximately relaxed Women's L–XL / Men's M–L; verify against flat measurements below)"
-  - "Measurements (taken flat): Shoulders [XX] cm · Chest (pit-to-pit) [XX] cm · Sleeve [XX] cm · Total back length [XX] cm"
+  - "Measurements (taken flat): Shoulders 55 cm · Chest (pit-to-pit) 61 cm · Sleeve 67 cm · Total back length 87 cm"
   - "Materials: 100% heavyweight tightly woven dry-hand tobacco-brown cotton twill"
   - "Construction & Details: Concealed fly-front button placket with four-hole urea/corozo-style buttons, spread collar, curved Western-inspired front and back yokes, deep interior patch pockets outlined by exterior topstitching, double-needle felled seams, and pleated buttoned barrel cuffs."
   - "Condition: Very good vintage condition with strong, unfaded twill structure, some service character, including minor fraying along the cuff edge and buttonhole wear."
