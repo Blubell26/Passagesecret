@@ -3,8 +3,8 @@ title: "Cream Nylon Jersey Dress Gloves with Dorsal Pintucks"
 section: accessories
 era: "1950s – Early 1960s"
 origin: "Vienne"
-price: "€30"
-price_eur: 30
+price: "€45"
+price_eur: 45
 status: available
 date: 2026-12-22
 images:
