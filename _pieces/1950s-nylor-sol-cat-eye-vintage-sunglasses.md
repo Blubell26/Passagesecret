@@ -1,5 +1,5 @@
 ---
-title: "1950s Essel NYLOR-SOL Cat-Eye Gold Sunglasses & Original Case"
+title: "Essel NYLOR-SOL Cat-Eye Gold Sunglasses & Original Case"
 section: accessories
 era: "Circa 1950s"
 origin: "Carcassonne, South of France"
