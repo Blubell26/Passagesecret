@@ -9,9 +9,9 @@ price_eur: 65
 status: available
 date: 2026-12-24
 images:
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
+  - images/IMG_5360.jpeg
+  - images/IMG_5361.jpeg
+  - images/IMG_5362.jpeg
 alt: "Pair of antique early 20th-century French Belle Epoque porcelain dessert plates with slate-blue rims, pink rose garlands, and gold gilt trim on unbleached embroidered linen"
 description: "Pair of antique French Belle Époque porcelain dessert plates (c. 1900–1925) featuring dusty slate-blue rims, pink Pompadour rose garlands, gold gilt borders, and traditional double kiln-support foot rings."
 specs:
