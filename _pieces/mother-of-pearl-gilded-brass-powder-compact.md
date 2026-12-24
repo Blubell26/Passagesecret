@@ -1,6 +1,6 @@
 ---
 layout: piece
-title: "1950s Mother-of-Pearl Checkerboard & Gilded Brass Powder Compact"
+title: "Mother-of-Pearl Checkerboard & Gilded Brass Powder Compact"
 section: objects
 era: "1950s"
 origin: "Bologna,Italy"
