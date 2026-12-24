@@ -2,7 +2,7 @@
 layout: piece
 title: "Inlaid Mother-of-Pearl & Gold-Tone Geometric Tie Bar"
 section: accessories
-era: "1950s"
+era: "1955-1962"
 origin: "Cardiff, wales"
 price: "€50"
 price_eur: 50
