@@ -22,6 +22,6 @@ specs:
   - "Condition: Very good vintage condition; high-gloss polish and intact brass inlay throughout"
 ---
 
-Signed inside the band by **Louis Legrand Paris**—the celebrated French hair-ornament house renowned for museum-caliber *haute coiffure* accessories crafted in the Oyonnax *tabletier* tradition—this 1980s headband elevates classic cellulose acetate through true inlaid marquetry. Rather than surface printing, translucent marbled amber-cognac cartouches are set flush into the deep espresso band and outlined with fine brass wire, echoing 18th-century Boulle tortoiseshell-and-brass work in a clean, sculptural silhouette.
+This 1980s headband elevates classic cellulose acetate through true inlaid marquetry. Rather than surface printing, translucent marbled amber-cognac cartouches are set flush into the deep espresso band and outlined with fine brass wire, echoing 18th-century Boulle tortoiseshell-and-brass work in a clean, sculptural silhouette.
 
 Finished with a mirror-smooth hand polish and discreet interior grip teeth, it brings warm architectural poise to swept-back hair or a low chignon. Preserved in glossy, intact condition with crisp brass framing and legible maker's stamp.
