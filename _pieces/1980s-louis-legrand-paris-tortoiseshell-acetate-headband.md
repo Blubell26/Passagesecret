@@ -9,7 +9,9 @@ price_eur: 75
 status: available
 date: 2026-12-23
 images:
-  - images/IMG_XXXX.jpeg
+  - images/IMG_5340.jpeg
+  - images/IMG_5336.jpeg
+  - images/IMG_5038.jpeg
 alt: "1980s Louis Legrand Paris dark espresso acetate headband inlaid with marbled amber tortoiseshell panels and fine brass wire on unbleached embroidered linen"
 description: "Signed 1980s Louis Legrand Paris hand-finished cellulose acetate headband in deep espresso inlaid with marbled amber-cognac tortoiseshell cartouches framed in fine brass wire."
 specs:
