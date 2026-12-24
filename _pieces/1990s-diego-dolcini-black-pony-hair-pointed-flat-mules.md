@@ -15,7 +15,7 @@ alt: "Late 1990s Diego Dolcini black calf-hair pointed-toe flat mules with slend
 description: "Rare late-1990s / early-2000s Italian Diego Dolcini black calf-hair pointed-toe flat mules featuring sculpted square-cut vamps, slender buckled leather instep straps, and low stacked heels."
 specs:
   - "Designer: Diego Dolcini (signed woven insole labels, Made in Italy)"
-  - "Size: 38 1/2 (fits small)
+  - "Size: IT 38.5 (fits small; best for IT 37.5–38)"
   - "Era: Late 1990s / Early 2000s Italian Footwear"
   - "Materials: Genuine black calf-hair (pony-hair) uppers, smooth black leather lining, insole, and buckled instep straps"
   - "Silhouette: Elongated pointed toe, architectural square-cut throat, delicate side-buckled Mary Jane instep strap, and low flat heel"
