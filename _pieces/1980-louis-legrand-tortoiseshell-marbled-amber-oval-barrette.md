@@ -1,6 +1,6 @@
 ---
 layout: piece
-title: "1980s Louis Legrand Paris Marbled Amber Oval Barrette"
+title: "Louis Legrand Paris Marbled Amber Oval Barrette"
 section: accessories
 era: "1970s – 1980s"
 origin: "Limoges, France"
