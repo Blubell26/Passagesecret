@@ -15,7 +15,7 @@ images:
 alt: "1950s tapered gold-tone tie bar inlaid with luminous white mother-of-pearl and geometric metal lines on unbleached embroidered linen"
 description: "Mid-century 1950s tapered gold-tone tie clip inlaid with silver-white mother-of-pearl divided by fine V-shaped geometric ribs, fitted with a spring alligator clasp."
 specs:
-  - "Era: 1950s Mid-Century Menswear"
+  - "Era: 1950s Mid-Century British Menswear"
   - "Materials: Natural white mother-of-pearl (nacre) inlay, gilded brass frame and spring clasp"
   - "Closure: Serrated spring alligator clip for secure hold on silk or wool ties"
   - "Condition: Very good vintage condition; intact luminous nacre inlay, firm spring tension, light period patina to brass"
