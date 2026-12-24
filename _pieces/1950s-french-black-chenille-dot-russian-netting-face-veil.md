@@ -9,8 +9,8 @@ price_eur: 45
 status: available
 date: 2026-12-23
 images:
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
+  - images/IMG_5330.jpeg
+  - images/IMG_5320.jpeg
 alt: "1950s French black chenille-dot Russian netting voilette face veil on unbleached embroidered linen"
 description: "Authentic mid-century 1950s French black Russian-netting voilette face veil dotted with plush black chenille mouches and gathered at the crown."
 specs:
