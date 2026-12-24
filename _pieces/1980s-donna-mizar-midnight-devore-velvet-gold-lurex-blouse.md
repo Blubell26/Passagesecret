@@ -2,8 +2,8 @@
 layout: piece
 title: "Donna Mizar Midnight Devoré Velvet & Gold Lurex Blouse"
 section: clothing
-era: "1980s"
-origin: "ITALY"
+era: "1988-1992"
+origin: "bologna, ITALY"
 price: "€125"
 price_eur: 125
 status: available
