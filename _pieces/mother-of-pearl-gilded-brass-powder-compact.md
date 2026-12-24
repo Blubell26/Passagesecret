@@ -10,9 +10,9 @@ status: available
 date: 2026-12-23
 images:
   - images/IMG_5332.jpeg
-  - images/IMG_XXXX.jpeg
+  - images/IMG_5334.jpeg
   - images/IMG_5335.jpeg
-  - images/IMG_XXXX.jpeg
+  - images/IMG_5330.jpeg
 alt: "1950s square mother-of-pearl checkerboard and gilded brass powder compact on unbleached embroidered linen"
 description: "Mid-century 1950s square powder compact featuring a 25-tile iridescent mother-of-pearl checkerboard lid, beveled interior mirror, hinged inner powder cover, and ribbed gilded brass base."
 specs:
