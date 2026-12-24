@@ -3,7 +3,7 @@ layout: piece
 title: "1950s French Black Chenille-Dot Russian Netting Voilette Face Veil"
 section: accessories
 era: "1950s"
-origin: "FRANCE"
+origin: "Bezièrs"
 price: "€45"
 price_eur: 45
 status: available
