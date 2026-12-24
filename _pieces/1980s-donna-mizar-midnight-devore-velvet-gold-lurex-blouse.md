@@ -9,8 +9,8 @@ price_eur: 125
 status: available
 date: 2026-12-24
 images:
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
+  - images/IMG_5367.jpeg
+  - images/IMG_5368.jpeg
 alt: "1980s Donna Mizar midnight-blue sheer devore velvet long-sleeve blouse with peacock-blue medallions edged in gold lurex on a vintage wooden hanger"
 description: "1980s Italian Donna Mizar sheer midnight-navy chiffon blouse patterned with plush peacock-blue cut-velvet medallions edged in metallic gold lurex thread, Size IT 44."
 specs:
