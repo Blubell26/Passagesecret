@@ -9,9 +9,8 @@ price_eur: 50
 status: available
 date: 2026-12-24
 images:
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
-  - images/IMG_XXXX.jpeg
+  - images/IMG_5342.jpeg
+  - images/IMG_5326.jpeg
 alt: "1950s tapered gold-tone tie bar inlaid with luminous white mother-of-pearl and geometric metal lines on unbleached embroidered linen"
 description: "Mid-century 1950s tapered gold-tone tie clip inlaid with silver-white mother-of-pearl divided by fine V-shaped geometric ribs, fitted with a spring alligator clasp."
 specs:
