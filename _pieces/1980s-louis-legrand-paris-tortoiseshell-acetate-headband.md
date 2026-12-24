@@ -3,7 +3,7 @@ layout: piece
 title: "Louis Legrand Paris Brass-Inlaid Tortoiseshell Acetate Headband"
 section: accessories
 era: "1980s"
-origin: "PARIS, FRANCE"
+origin: "Limoges, FRANCE"
 price: "€75"
 price_eur: 75
 status: available
