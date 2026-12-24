@@ -21,6 +21,6 @@ specs:
   - "Condition: Very good vintage condition; intact luminous nacre inlay, firm spring tension, light period patina to brass"
 ---
 
-Reflecting the architectural restraint of 1950s tailoring—when slimmed-down lapels and narrower neckties called for sleeker, more streamlined haberdashery—this mid-century tie bar pairs a tapered *navette* silhouette with luminous silver-white mother-of-pearl (*nacre*). Fine V-shaped metal ribs divide the inlaid shell into crisp geometric facets that catch natural light without ostentation.
+Reflecting the architectural restraint of British 1950s tailoring—when slimmed-down lapels and narrower neckties called for sleeker, more streamlined haberdashery—this mid-century tie bar pairs a tapered *navette* silhouette with luminous silver-white mother-of-pearl (*nacre*). Fine V-shaped metal ribs divide the inlaid shell into crisp geometric facets that catch natural light without ostentation.
 
 Finished on the reverse with a serrated gilded-brass alligator clip engineered to hold firmly onto silk or fine wool without snagging, it transitions effortlessly from classic menswear to fastening a silk scarf or tailored shirt placket. Preserved with intact mother-of-pearl inlay, crisp spring tension, and warm mid-century patina.
