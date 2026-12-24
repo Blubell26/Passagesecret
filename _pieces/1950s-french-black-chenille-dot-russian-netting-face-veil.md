@@ -1,6 +1,6 @@
 ---
 layout: piece
-title: "1950s French Black Chenille-Dot Russian Netting Voilette Face Veil"
+title: "French Black Chenille-Dot Russian Netting Voilette Face Veil"
 section: accessories
 era: "1950s"
 origin: "Bezièrs"
