@@ -43,6 +43,7 @@ layout: default
           data-price="{{ page.price_eur | default: 0 }}"
           data-display-price="{{ page.price | escape }}"
           data-image="{{ page.images[0] | relative_url }}">Add to Bag</button>
+        <p class="preview-notice">Archive Preview — Acquisitions Opening Soon</p>
         {% endif %}
         <a class="ghost-btn" href="{{ '/' | append: page.section | append: '/' | relative_url }}">Back to {{ page.section }}</a>
       </div>
