@@ -728,4 +728,25 @@ footer { padding: 0.6rem 6vw 1.2rem; text-align: center; }
   margin-bottom: 1.8rem;
 }
 
+/* Temporary Archive Preview Mode (pause acquisitions cleanly) */
+#openBagBtn,
+#bagDrawer,
+#addToBagBtn,
+.piece-acquire-btn,
+a[href^="mailto:"][class*="btn"] {
+  display: none !important;
+}
+
+.preview-notice {
+  margin-top: 1.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(30, 27, 24, 0.25);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #1E1B18;
+  opacity: 0.8;
+}
+
 .close-wrap { text-align: center; }
