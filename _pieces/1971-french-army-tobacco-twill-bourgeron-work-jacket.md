@@ -18,7 +18,7 @@ alt: "1971 French Army tobacco-brown cotton twill bourgeron work jacket with con
 description: "An original 1971 French military issue tobacco-brown cotton twill work jacket (bourgeron / veste de travail) stamped 100 85 7L 71 / IPPCF along the interior lining, combining utilitarian service tailoring with sweeping Western-inspired curved yokes and a concealed fly-front button placket. the exact mid-century French military silhouette that inspired heritage labels like Anatomica, Porter Classic, and Sugar Cane. フランス軍 1971年製 ブルジュロン コットンツイル ワークジャケット。"
 specs:
   - "Issue & Label: Armée Française (French Military) — Stamped 100 85 7L 71 / IPPCF"
-  - "Era & Provenance: 1971 · Sourced in South of France"
+  - "Era & Provenance: 1971 · Found in South of France"
   - "Size: Tagged 100 85 (fits approximately relaxed Women's L–XL / Men's M–L; verify against flat measurements below)"
   - "Measurements (taken flat): Shoulders 55 cm · Chest (pit-to-pit) 61 cm · Sleeve 67 cm · Total back length 87 cm"
   - "Materials: 100% heavyweight tightly woven dry-hand tobacco-brown cotton twill"
