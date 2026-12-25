@@ -27,7 +27,7 @@ layout: default
     </div>
 
     <div class="piece-details">
-      <p class="piece-meta-line">{{ page.era }} · Sourced in {{ page.origin }} · {% if page.status == 'sold' %}Archived{% else %}{{ page.price }}{% endif %}</p>
+      <p class="piece-meta-line">{{ page.era }} · Found in {{ page.origin }} · {% if page.status == 'sold' %}Archived{% else %}{{ page.price }}{% endif %}</p>
       {% if content != blank %}
       <div class="piece-essay">{{ content }}</div>
       {% endif %}
